@@ -199,7 +199,95 @@ function CollectionBlock({ b }) {
   );
 }
 
+function HeroBlock({ b }) {
+  return (
+    <div className="hero">
+      <h1 className="hero-title">{b.title}</h1>
+      {b.sub && <p className="hero-sub">{b.sub}</p>}
+    </div>
+  );
+}
+
+function StatsBlock({ b }) {
+  return (
+    <div className="stats">
+      {b.items.map((it, i) => (
+        <div key={i} className="stat">
+          <div className="stat-num">{it.num}</div>
+          <div className="stat-label">{it.label}</div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function ResourcesBlock({ b }) {
+  return (
+    <section className="res">
+      <div className="res-head">
+        <h2 className="res-title">{b.title}</h2>
+        {b.more && (
+          <MaybeLink url={b.more.url} className="res-more">
+            {b.more.text} <Icon name="chevronRight" size={14} />
+          </MaybeLink>
+        )}
+      </div>
+      <div className="res-grid">
+        {b.items.map((it, i) => (
+          <MaybeLink key={i} url={it.url} className="res-card">
+            <div className="res-img">
+              <img src={it.image} alt={it.text} loading="lazy" />
+            </div>
+            <span className="res-name">{it.text}</span>
+          </MaybeLink>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function IgEmbedBlock({ b }) {
+  return (
+    <section className="igv">
+      {b.title && <h2 className="res-title">{b.title}</h2>}
+      <div className="igv-frame">
+        <iframe
+          src={`https://www.instagram.com/reel/${b.code}/embed/`}
+          title={b.title || "Instagram 影片"}
+          loading="lazy"
+          allowFullScreen
+        />
+      </div>
+    </section>
+  );
+}
+
+function QuotesBlock({ b }) {
+  return (
+    <section className="quotes">
+      <h2 className="res-title">{b.title}</h2>
+      <div className="quote-list">
+        {b.items.map((it, i) => (
+          <figure key={i} className="quote">
+            <div className="quote-score">整體滿意度 {it.score} / 10</div>
+            <blockquote>{it.text}</blockquote>
+            <figcaption>
+              {it.name}・大師班 {it.stage}
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+      {b.note && <p className="quote-note">{b.note}</p>}
+    </section>
+  );
+}
+
 const RENDERERS = {
+  quotes: QuotesBlock,
+  hero: HeroBlock,
+  stats: StatsBlock,
+  resources: ResourcesBlock,
+  igembed: IgEmbedBlock,
   title: TitleBlock,
   divider: DividerBlock,
   banner: ImageBlock,

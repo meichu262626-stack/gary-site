@@ -82,6 +82,94 @@
   },
   "blocks": [
     {
+      "id": "x-hero",
+      "type": "hero",
+      "title": "開心吃，不復胖",
+      "sub": "把你原本就會吃的食物\n調成剛好的份量"
+    },
+    {
+      "id": "x-stats",
+      "type": "stats",
+      "items": [
+        {
+          "num": "20萬+",
+          "label": "Threads 追蹤"
+        },
+        {
+          "num": "百位",
+          "label": "學員陪伴"
+        },
+        {
+          "num": "高考",
+          "label": "合格營養師"
+        }
+      ]
+    },
+    {
+      "id": "x-res",
+      "type": "resources",
+      "title": "免費資源",
+      "more": {
+        "text": "看全部",
+        "url": "/tab/about"
+      },
+      "items": [
+        {
+          "text": "45頁營養筆記",
+          "image": "/images/pagesBlocks_3Yr2cVO3PMKGOa0KsiGe_itemMap.DY0MZIuRqar8PLIBlwPP-.image.webp",
+          "url": "https://gary365.pse.is/92t47v"
+        },
+        {
+          "text": "外食懶人包",
+          "image": "/images/pagesBlocks_rzUPQ6Yhx2D2CeXHh0Ge_itemMap.2NU1zv3o9cG2cathnErO3.image.webp",
+          "url": "https://dietitianbgg.kit.com/bba0b12ed2"
+        },
+        {
+          "text": "90天全攻略",
+          "image": "/images/pagesBlocks_vc2NpUQB1oo8FHRcYdHhr_itemMap.YFFJQdMh_XCDYWAZNaDxG.image.webp",
+          "url": "https://www.notion.so/90-c53aedef0ba182cc96cf0162bc6bf2e9"
+        }
+      ]
+    },
+    {
+      "id": "x-video",
+      "type": "igembed",
+      "title": "推薦先看這一支",
+      "code": "DdthfmNOKgb"
+    },
+    {
+      "id": "x-quotes",
+      "type": "quotes",
+      "title": "學員怎麼說",
+      "note": "大師班學員問卷回饋（名字已遮）",
+      "items": [
+        {
+          "name": "佩○",
+          "stage": "30 天",
+          "score": 10,
+          "text": "讓我知道好好吃飯，給身體充足的能量，才是最正確的減重方式。我外食居多，吃容易買到的食物，也不會對減重感到焦慮。"
+        },
+        {
+          "name": "A○○○",
+          "stage": "30 天",
+          "score": 10,
+          "text": "跟食物和解，我開始敢吃正常份量的碳水，體重也沒有因此飆高，整個人看起來小一號。"
+        },
+        {
+          "name": "阿○",
+          "stage": "30 天",
+          "score": 9,
+          "text": "以前知道要吃均衡，但份量多少不清楚。現在知道自己要吃多少，什麼都可以吃，不用特別忌口，這樣很棒。"
+        },
+        {
+          "name": "昀○",
+          "stage": "90 天",
+          "score": 10,
+          "text": "最有感的是排便終於順暢了。之前很容易卡卡，後來找到是油脂吃不夠。"
+        }
+      ]
+    },
+    {
       "id": "FB2g3qCEzL5eqgjSvSkM",
       "type": "integrations",
       "platform": "threads",
@@ -362,6 +450,10 @@
         {
           "text": "減肥一定得餓肚子嗎？",
           "description": "減肥餓肚子，先失敗一半，多數人餓肚子就是為了讓肥可以減快一點，但殊不知餓肚子對自己與身體的壓力，影響荷爾蒙分泌，長期而言反而會讓減脂不順利，更不用說，靠餓肚子減肥，堅持不下去只是時間問題，當不繼續餓就是復胖的開始"
+        },
+        {
+          "text": "每天外食也可以減嗎？",
+          "description": "可以！重點是學會在常去的店挑對組合，便利商店、麥當勞、自助餐都有適合減脂的吃法。到官方 LINE 輸入「外食」，可以領 52 頁減脂外食菜單。"
         },
         {
           "text": "不吃晚餐瘦比較快嗎？",

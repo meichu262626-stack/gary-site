@@ -1,5 +1,7 @@
 import "./globals.css";
 import { getSite, SITE_ORIGIN, pageUrl } from "../lib/content";
+import BottomBar from "../components/BottomBar";
+import Analytics from "../components/Analytics";
 
 // 分享預覽圖用 JPG（LINE 對 WebP 支援不穩）
 const OG_IMAGE = pageUrl("/og/avatar.jpg");
@@ -28,7 +30,11 @@ export async function generateMetadata() {
 export const viewport = { width: "device-width", initialScale: 1 };
 
 export default async function RootLayout({ children }) {
-  const { profile } = await getSite();
+  const { profile, social, blocks } = await getSite();
+  const lineUrl = social.find((s) => s.platform === "line")?.url;
+  const consultUrl = blocks
+    .flatMap((b) => (b.type === "list" ? b.items : []))
+    .find((it) => /consult/.test(it.url || ""))?.url;
   return (
     <html lang="zh-Hant-TW" style={{ "--theme": profile.theme, "--page-bg": profile.background }}>
       <head>
@@ -46,6 +52,8 @@ export default async function RootLayout({ children }) {
             <span>© {new Date().getFullYear()} {profile.name}</span>
           </footer>
         </div>
+        <BottomBar lineUrl={lineUrl} consultUrl={consultUrl} />
+        <Analytics />
       </body>
     </html>
   );
