@@ -1,4 +1,5 @@
 import Script from "next/script";
+import ClickTracker from "./ClickTracker";
 
 // Google 分析：設定環境變數 NEXT_PUBLIC_GA_ID（G-XXXX）才會載入，沒設就什麼都不做
 export default function Analytics() {
@@ -10,6 +11,7 @@ export default function Analytics() {
       <Script id="ga" strategy="afterInteractive">
         {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${id}');`}
       </Script>
+      <ClickTracker />
     </>
   );
 }

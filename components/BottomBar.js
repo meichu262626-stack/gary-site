@@ -13,8 +13,7 @@ export default function BottomBar({ lineUrl, consultUrl }) {
           預約免費諮詢
         </a>
         <a href={lineUrl} className="bb-line" target="_blank" rel="noopener noreferrer" aria-label="加入官方 LINE">
-          <Icon name="line" size={26} />
-          <span>LINE</span>
+          <Icon name="line" size={30} />
         </a>
       </div>
     </nav>

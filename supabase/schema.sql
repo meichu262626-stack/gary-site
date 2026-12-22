@@ -61,3 +61,18 @@ create trigger site_content_history_trg before insert or update on public.site_c
 
 -- 建好帳號後，把自己設成管理員（把信箱換成你登入後台用的信箱）：
 -- insert into public.site_admins (user_id) select id from auth.users where email = '你的信箱';
+
+-- ===== 後台上傳圖片（Storage）=====
+insert into storage.buckets (id, name, public) values ('site-images', 'site-images', true)
+on conflict (id) do nothing;
+
+drop policy if exists "site images public read" on storage.objects;
+create policy "site images public read" on storage.objects for select using (bucket_id = 'site-images');
+
+drop policy if exists "site images admin write" on storage.objects;
+create policy "site images admin write" on storage.objects for insert
+  with check (bucket_id = 'site-images' and public.is_site_admin());
+
+drop policy if exists "site images admin delete" on storage.objects;
+create policy "site images admin delete" on storage.objects for delete
+  using (bucket_id = 'site-images' and public.is_site_admin());

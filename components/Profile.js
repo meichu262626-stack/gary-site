@@ -7,7 +7,7 @@ export default function Profile({ profile, social }) {
     <div className="profile">
       <div className="profile-cover">
         <div className="profile-cover-mask">
-          <img src={profile.avatar} alt={profile.name} />
+          <img src={profile.avatar} alt={profile.name} fetchPriority="high" />
         </div>
         <div className="profile-name">
           <h1>{profile.name}</h1>

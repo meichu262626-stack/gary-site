@@ -19,7 +19,7 @@ html {
 }
 
 body {
-  font-family: "Noto Sans", "Noto Sans TC", sans-serif;
+  font-family: var(--font-latin), "PingFang TC", "Noto Sans TC", "Noto Sans CJK TC", "Microsoft JhengHei", sans-serif;
   font-size: 16px;
   line-height: 24px;
   color: #333;
@@ -433,9 +433,12 @@ ul {
 }
 /* 原頁有這行字但是透明的（給螢幕閱讀器用） */
 .social-card-label {
-  font-size: 12px;
-  line-height: 18px;
-  color: transparent;
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
 }
 .social-card-name {
   font-size: 14px;
@@ -585,7 +588,7 @@ ul {
   text-align: center;
   font-size: 14px;
   line-height: 21px;
-  color: #777;
+  color: #9a9a9a;
   min-height: 103px;
   display: flex;
   align-items: center;
@@ -922,3 +925,55 @@ body {
 .adm-item { border: 1px solid #2a2a2a; border-radius: 10px; padding: 8px 10px; margin-top: 8px; }
 .adm-item-head { display: flex; justify-content: space-between; align-items: center; color: #aaa; font-size: 13px; }
 .adm-thumb { width: 64px; height: 64px; object-fit: cover; border-radius: 6px; margin-top: 6px; }
+
+.igv-cover {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 9 / 16;
+  max-height: 640px;
+  border: 0;
+  padding: 0;
+  border-radius: 16px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #111;
+}
+.igv-cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.igv-play {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.55);
+  color: #fff;
+  font-size: 28px;
+  line-height: 72px;
+  text-align: center;
+  padding-left: 6px;
+}
+.hero-cta {
+  display: inline-block;
+  margin-top: 16px;
+  background: #00873c;
+  color: #fff;
+  font-weight: 700;
+  font-size: 17px;
+  line-height: 26px;
+  padding: 12px 28px;
+  border-radius: 999px;
+}
+.hero-cta-note {
+  display: block;
+  margin-top: 8px;
+  font-size: 13px;
+  color: #aaa;
+}

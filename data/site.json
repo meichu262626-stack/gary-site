@@ -85,7 +85,12 @@
       "id": "x-hero",
       "type": "hero",
       "title": "開心吃，不復胖",
-      "sub": "把你原本就會吃的食物\n調成剛好的份量"
+      "sub": "把你原本就會吃的食物\n調成剛好的份量",
+      "cta": {
+        "text": "加 LINE 領免費減脂資源",
+        "url": "https://line.me/R/ti/p/@555jxqvn",
+        "note": "外食攻略、減脂菜單、營養筆記都在 LINE"
+      }
     },
     {
       "id": "x-stats",
@@ -135,7 +140,8 @@
       "id": "x-video",
       "type": "igembed",
       "title": "推薦先看這一支",
-      "code": "DdthfmNOKgb"
+      "code": "DdthfmNOKgb",
+      "cover": "/images/ig_DdthfmNOKgb.webp"
     },
     {
       "id": "x-quotes",

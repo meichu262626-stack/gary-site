@@ -1,4 +1,8 @@
 import "./globals.css";
+import { Noto_Sans } from "next/font/google";
+
+// 英文字型放在自己網站上；中文用手機內建字型（iPhone 蘋方、Android 思源黑體），不用下載，開得快
+const notoSans = Noto_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-latin", display: "swap" });
 import { getSite, SITE_ORIGIN, pageUrl } from "../lib/content";
 import BottomBar from "../components/BottomBar";
 import Analytics from "../components/Analytics";
@@ -36,15 +40,7 @@ export default async function RootLayout({ children }) {
     .flatMap((b) => (b.type === "list" ? b.items : []))
     .find((it) => /consult/.test(it.url || ""))?.url;
   return (
-    <html lang="zh-Hant-TW" style={{ "--theme": profile.theme, "--page-bg": profile.background }}>
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="" />
-        <link
-          rel="stylesheet"
-          href="https://fonts.googleapis.com/css2?family=Noto+Sans:wght@400;500;600;700;800;900&family=Noto+Sans+TC:wght@400;500;600;700;800;900&display=swap"
-        />
-      </head>
+    <html lang="zh-Hant-TW" className={notoSans.variable} style={{ "--theme": profile.theme, "--page-bg": profile.background }}>
       <body>
         <div className="page">
           <main className="container">{children}</main>

@@ -35,11 +35,51 @@ function Field({ k, value, onChange }) {
   );
 }
 
+// 上傳前先在瀏覽器縮成最寬 1200、轉 WebP，手機拍的大照片也不會拖慢網站
+async function shrink(file) {
+  const img = await createImageBitmap(file);
+  const scale = Math.min(1, 1200 / img.width);
+  const c = document.createElement("canvas");
+  c.width = Math.round(img.width * scale);
+  c.height = Math.round(img.height * scale);
+  c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+  return await new Promise((r) => c.toBlob(r, "image/webp", 0.82));
+}
+
+function ImageField({ value, onChange, sb }) {
+  const [busy, setBusy] = useState("");
+  const upload = async (file) => {
+    if (!file || !sb) return setBusy(sb ? "" : "試看模式不能上傳");
+    setBusy("上傳中…");
+    try {
+      const blob = await shrink(file);
+      const path = `uploads/${Date.now()}.webp`;
+      const { error } = await sb.storage.from("site-images").upload(path, blob, { contentType: "image/webp" });
+      if (error) throw error;
+      onChange(sb.storage.from("site-images").getPublicUrl(path).data.publicUrl);
+      setBusy("換好了，記得按存檔");
+    } catch (e) {
+      setBusy("上傳失敗：" + (e.message || e));
+    }
+  };
+  return (
+    <div className="adm-field">
+      <span>圖片</span>
+      {value && <img src={value} alt="" className="adm-thumb" />}
+      <input type="file" accept="image/*" onChange={(e) => upload(e.target.files?.[0])} />
+      {busy && <small className="adm-msg">{busy}</small>}
+    </div>
+  );
+}
+
 // 把一個物件裡可以改的文字欄位攤開來
-function Editable({ obj, onChange }) {
+function Editable({ obj, onChange, sb }) {
   return (
     <>
       {Object.entries(obj).map(([k, v]) => {
+        if ((k === "image" || k === "avatar" || k === "cover") && typeof v === "string") {
+          return <ImageField key={k} value={v} sb={sb} onChange={(nv) => onChange({ ...obj, [k]: nv })} />;
+        }
         if (typeof v === "string" && FIELD_NAMES[k]) {
           return <Field key={k} k={k} value={v} onChange={(nv) => onChange({ ...obj, [k]: nv })} />;
         }
@@ -52,8 +92,7 @@ function Editable({ obj, onChange }) {
                     第 {i + 1} 項
                     <button type="button" onClick={() => onChange({ ...obj, items: v.filter((_, j) => j !== i) })}>刪除這項</button>
                   </div>
-                  {it.image && <img src={it.image} alt="" className="adm-thumb" />}
-                  <Editable obj={it} onChange={(ni) => onChange({ ...obj, items: v.map((x, j) => (j === i ? ni : x)) })} />
+                  <Editable obj={it} sb={sb} onChange={(ni) => onChange({ ...obj, items: v.map((x, j) => (j === i ? ni : x)) })} />
                 </div>
               ))}
               {v.length > 0 && (
@@ -70,7 +109,7 @@ function Editable({ obj, onChange }) {
   );
 }
 
-function BlockList({ blocks, setBlocks }) {
+function BlockList({ blocks, setBlocks, sb }) {
   const move = (i, d) => {
     const j = i + d;
     if (j < 0 || j >= blocks.length) return;
@@ -89,7 +128,7 @@ function BlockList({ blocks, setBlocks }) {
         <button type="button" onClick={() => move(i, 1)}>↓ 下移</button>
         <button type="button" onClick={() => confirm("確定刪除這個區塊？存檔前都還能按「放棄修改」") && setBlocks(blocks.filter((_, j) => j !== i))}>刪除區塊</button>
       </div>
-      <Editable obj={b} onChange={(nb) => setBlocks(blocks.map((x, j) => (j === i ? nb : x)))} />
+      <Editable obj={b} sb={sb} onChange={(nb) => setBlocks(blocks.map((x, j) => (j === i ? nb : x)))} />
     </details>
   ));
 }
@@ -193,13 +232,15 @@ export default function Admin() {
         <div className="adm-block open">
           <Field k="name" value={data.profile.name} onChange={(v) => setData({ ...data, profile: { ...data.profile, name: v } })} />
           <Field k="description" value={data.profile.description} onChange={(v) => setData({ ...data, profile: { ...data.profile, description: v } })} />
+          <ImageField value={data.profile.avatar} sb={sb} onChange={(v) => setData({ ...data, profile: { ...data.profile, avatar: v } })} />
           <Field k="title" value={data.profile.seoTitle} onChange={(v) => setData({ ...data, profile: { ...data.profile, seoTitle: v } })} />
         </div>
       )}
-      {tab === "home" && <BlockList blocks={data.blocks} setBlocks={(b) => setData({ ...data, blocks: b })} />}
+      {tab === "home" && <BlockList sb={sb} blocks={data.blocks} setBlocks={(b) => setData({ ...data, blocks: b })} />}
       {data.pages.map((p, pi) =>
         tab === p.slug ? (
           <BlockList
+            sb={sb}
             key={p.slug}
             blocks={p.blocks}
             setBlocks={(b) => setData({ ...data, pages: data.pages.map((x, j) => (j === pi ? { ...x, blocks: b } : x)) })}

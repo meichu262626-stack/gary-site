@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { Icon, InstagramWordmark } from "./icons";
 import Reveal from "./Reveal";
+import IgVideo from "./IgVideo";
 
 const TITLE_SIZES = { sm: "t-sm", md: "t-md", lg: "t-lg", xl: "t-xl" };
 
@@ -67,7 +68,7 @@ function ImageBlock({ b }) {
               <MaybeLink url={it.url} className="img-link">
                 <div className="img-clip">
                   <div className="img-ratio" style={{ aspectRatio: ratio }}>
-                    <img src={it.image} alt={it.text || ""} loading="lazy" />
+                    <img src={it.image} alt="" loading="lazy" />
                   </div>
                 </div>
                 {it.text && (
@@ -204,6 +205,14 @@ function HeroBlock({ b }) {
     <div className="hero">
       <h1 className="hero-title">{b.title}</h1>
       {b.sub && <p className="hero-sub">{b.sub}</p>}
+      {b.cta && (
+        <>
+          <a href={b.cta.url} className="hero-cta" target="_blank" rel="noopener noreferrer">
+            {b.cta.text}
+          </a>
+          {b.cta.note && <span className="hero-cta-note">{b.cta.note}</span>}
+        </>
+      )}
     </div>
   );
 }
@@ -236,7 +245,7 @@ function ResourcesBlock({ b }) {
         {b.items.map((it, i) => (
           <MaybeLink key={i} url={it.url} className="res-card">
             <div className="res-img">
-              <img src={it.image} alt={it.text} loading="lazy" />
+              <img src={it.image} alt="" loading="lazy" />
             </div>
             <span className="res-name">{it.text}</span>
           </MaybeLink>
@@ -250,14 +259,7 @@ function IgEmbedBlock({ b }) {
   return (
     <section className="igv">
       {b.title && <h2 className="res-title">{b.title}</h2>}
-      <div className="igv-frame">
-        <iframe
-          src={`https://www.instagram.com/reel/${b.code}/embed/`}
-          title={b.title || "Instagram 影片"}
-          loading="lazy"
-          allowFullScreen
-        />
-      </div>
+      <IgVideo code={b.code} title={b.title} cover={b.cover} />
     </section>
   );
 }
