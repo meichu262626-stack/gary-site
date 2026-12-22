@@ -977,3 +977,9 @@ body {
   font-size: 13px;
   color: #aaa;
 }
+.stats-note {
+  margin-top: 10px;
+  text-align: center;
+  font-size: 14px;
+  color: #ccc;
+}

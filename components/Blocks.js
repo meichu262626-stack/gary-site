@@ -219,14 +219,17 @@ function HeroBlock({ b }) {
 
 function StatsBlock({ b }) {
   return (
-    <div className="stats">
-      {b.items.map((it, i) => (
-        <div key={i} className="stat">
-          <div className="stat-num">{it.num}</div>
-          <div className="stat-label">{it.label}</div>
-        </div>
-      ))}
-    </div>
+    <>
+      <div className="stats">
+        {b.items.map((it, i) => (
+          <div key={i} className="stat">
+            <div className="stat-num">{it.num}</div>
+            <div className="stat-label">{it.label}</div>
+          </div>
+        ))}
+      </div>
+      {b.note && <p className="stats-note">✓ {b.note}</p>}
+    </>
   );
 }
 

@@ -108,7 +108,8 @@
           "num": "高考",
           "label": "合格營養師"
         }
-      ]
+      ],
+      "note": "我不賣任何產品，只教你怎麼吃"
     },
     {
       "id": "x-res",
@@ -562,6 +563,15 @@
       "align": "center",
       "size": "sm",
       "bold": true
+    },
+    {
+      "id": "x-noproduct",
+      "type": "title",
+      "text": "諮詢不推銷任何產品，放心聊。",
+      "align": "center",
+      "size": "sm",
+      "bold": false,
+      "color": "bright"
     }
   ],
   "pages": [
