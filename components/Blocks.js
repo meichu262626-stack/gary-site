@@ -288,6 +288,32 @@ function QuotesBlock({ b }) {
 }
 
 // 痛點小卡：把一段長文拆成標題、引言、幾張小卡、結論（字都用 Gary 原文）
+const PAIN_ICONS = {
+  eat: (
+    <>
+      <circle cx="12" cy="12" r="6.5" />
+      <path d="M3 3v5a1.5 1.5 0 0 0 3 0V3M4.5 8v13M21 3c-1.7 1-2.5 3-2.5 6h2.5v12" />
+    </>
+  ),
+  run: (
+    <>
+      <circle cx="14" cy="4" r="2" />
+      <path d="M6 12l3-4 4 1 3 4h3M13 9l-2 5 3 3-1 5M11 14l-3 3H4" />
+    </>
+  ),
+  pill: (
+    <>
+      <rect x="2.5" y="8" width="19" height="8" rx="4" transform="rotate(-45 12 12)" />
+      <path d="M9.2 9.2l5.6 5.6" />
+    </>
+  ),
+  needle: (
+    <>
+      <path d="M17 3l4 4M19 5l-3 3M16 6l2 2M15 7L6 16l2 2 9-9M8.5 12.5l1.5 1.5M10.5 10.5l1.5 1.5M6 16l-3 5 5-3" />
+    </>
+  ),
+};
+
 function PainBlock({ b }) {
   return (
     <section className="pain">
@@ -297,7 +323,9 @@ function PainBlock({ b }) {
       <div className="pain-grid">
         {b.items.map((it, i) => (
           <div key={i} className="pain-card">
-            <span className="pain-icon" aria-hidden="true">{it.icon}</span>
+            <svg className="pain-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
+              {PAIN_ICONS[it.icon]}
+            </svg>
             <span className="pain-text">{it.text}</span>
           </div>
         ))}

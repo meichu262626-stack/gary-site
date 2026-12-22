@@ -987,12 +987,13 @@ body {
 /* ---------- 痛點小卡 ---------- */
 .pain {
   text-align: center;
+  padding-top: 28px;
 }
 .pain-title {
-  font-size: 24px;
-  line-height: 34px;
+  font-size: 28px;
+  line-height: 38px;
   font-weight: 800;
-  color: var(--theme);
+  color: #fff;
 }
 .pain-lead {
   margin-top: 8px;
@@ -1002,9 +1003,10 @@ body {
   white-space: pre-line;
 }
 .pain-small {
-  margin: 14px 0 8px;
-  font-size: 14px;
-  color: #aaa;
+  margin: 16px 0 10px;
+  font-size: 17px;
+  line-height: 28px;
+  color: #f0f0f0;
 }
 .pain-grid {
   display: grid;
@@ -1022,8 +1024,9 @@ body {
   gap: 6px;
 }
 .pain-icon {
-  font-size: 26px;
-  line-height: 30px;
+  width: 30px;
+  height: 30px;
+  color: var(--theme);
 }
 .pain-text {
   font-size: 16px;

@@ -63,19 +63,19 @@
         },
         {
           "href": "https://www.instagram.com/p/DeUJRrZGW_H/",
-          "image": ""
+          "image": "/images/ig_post_DeUJRrZGW_H.webp"
         },
         {
           "href": "https://www.instagram.com/p/DeTExmrmY22/",
-          "image": ""
+          "image": "/images/ig_post_DeTExmrmY22.webp"
         },
         {
           "href": "https://www.instagram.com/p/DeRoDQ8GRmN/",
-          "image": ""
+          "image": "/images/ig_post_DeRoDQ8GRmN.webp"
         },
         {
           "href": "https://www.instagram.com/p/DeQgHfrGV93/",
-          "image": ""
+          "image": "/images/ig_post_DeQgHfrGV93.webp"
         }
       ]
     }
@@ -205,19 +205,19 @@
       "before": "無論靠",
       "items": [
         {
-          "icon": "🍽️",
+          "icon": "eat",
           "text": "少吃"
         },
         {
-          "icon": "🏃",
+          "icon": "run",
           "text": "多動"
         },
         {
-          "icon": "💊",
+          "icon": "pill",
           "text": "吃藥"
         },
         {
-          "icon": "💉",
+          "icon": "needle",
           "text": "打針"
         }
       ],
