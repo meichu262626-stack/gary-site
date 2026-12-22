@@ -287,7 +287,29 @@ function QuotesBlock({ b }) {
   );
 }
 
+// 痛點小卡：把一段長文拆成標題、引言、幾張小卡、結論（字都用 Gary 原文）
+function PainBlock({ b }) {
+  return (
+    <section className="pain">
+      <h2 className="pain-title">{b.title}</h2>
+      <p className="pain-lead">{b.lead}</p>
+      {b.before && <p className="pain-small">{b.before}</p>}
+      <div className="pain-grid">
+        {b.items.map((it, i) => (
+          <div key={i} className="pain-card">
+            <span className="pain-icon" aria-hidden="true">{it.icon}</span>
+            <span className="pain-text">{it.text}</span>
+          </div>
+        ))}
+      </div>
+      {b.after && <p className="pain-small">{b.after}</p>}
+      <p className="pain-end">{b.conclusion}</p>
+    </section>
+  );
+}
+
 const RENDERERS = {
+  pain: PainBlock,
   quotes: QuotesBlock,
   hero: HeroBlock,
   stats: StatsBlock,

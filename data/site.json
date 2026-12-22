@@ -199,12 +199,30 @@
     },
     {
       "id": "C58bpaFtcyIAQ3B083yr",
-      "type": "title",
-      "html": "<p style=\"text-align:center\"><strong>為什麼減肥反覆失敗？</strong></p><p style=\"text-align:center\"></p><p style=\"text-align:center\">因為多數人減肥都在追求『快速』而非『成功』無論靠少吃、多動、吃藥、打針 瘦得多快，只要沒辦法一輩子執行下去，復胖就只是時間問題。</p><p></p>",
-      "align": "center",
-      "size": "md",
-      "headerFill": "default",
-      "bold": false
+      "type": "pain",
+      "title": "為什麼減肥反覆失敗？",
+      "lead": "因為多數人減肥都在追求\n『快速』而非『成功』",
+      "before": "無論靠",
+      "items": [
+        {
+          "icon": "🍽️",
+          "text": "少吃"
+        },
+        {
+          "icon": "🏃",
+          "text": "多動"
+        },
+        {
+          "icon": "💊",
+          "text": "吃藥"
+        },
+        {
+          "icon": "💉",
+          "text": "打針"
+        }
+      ],
+      "after": "瘦得多快，",
+      "conclusion": "只要沒辦法一輩子執行下去，\n復胖就只是時間問題。"
     },
     {
       "id": "Qfgc0h1yT63pfF50PO5E",
