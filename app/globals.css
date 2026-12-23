@@ -1045,3 +1045,13 @@ body {
   font-weight: 700;
   white-space: pre-line;
 }
+
+/* 12-23 評審：避免一個字掉到下一行 */
+.profile-desc, .l-lg-long, .list-text, .social-card-desc { text-wrap: balance; }
+.quote blockquote { text-wrap: pretty; }
+.collection-img { display: block; }
+.profile-desc, .l-lg-long, .social-card-desc { word-break: keep-all; overflow-wrap: anywhere; }
+@media (max-width: 480px) {
+  .social-card-left { flex-basis: 130px; }
+  .social-card-right { margin-left: 12px; }
+}
