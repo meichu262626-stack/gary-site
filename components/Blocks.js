@@ -181,9 +181,9 @@ function CollectionBlock({ b }) {
       {b.items.map((it, i) => (
         <div key={i} className="collection-card">
           {it.image && (
-            <div className="collection-img">
+            <a href={it.url} className="collection-img" target="_blank" rel="noopener noreferrer">
               <img src={it.image} alt={it.text || ""} loading="lazy" />
-            </div>
+            </a>
           )}
           <a href={it.url} className="collection-link" target="_blank" rel="noopener noreferrer">
             <span>{it.text}</span>
