@@ -10,6 +10,8 @@ export default function ImagePreloader() {
     const start = () => {
       timer = setTimeout(() => {
         document.querySelectorAll('img[loading="lazy"]').forEach((img) => {
+          // 收起來的「看更多」裡面的圖，等打開再載，不浪費流量
+          if (img.closest("details:not([open])")) return;
           img.loading = "eager";
         });
       }, 1200);
