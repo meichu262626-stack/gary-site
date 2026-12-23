@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Gary營養師",
-    "description": "▪️國家高考合格營養師\n▪️NASM-CPT 美國運動醫學院教練\n▪️CTSSN 台灣運動營養學會 運動營養認證\n▪️CTSSO 中華民國肥胖學會 體重管理專科認證",
+    "description": "▪️國家高考合格營養師\n▪️NASM-CPT 美國運動醫學院教練\n▪️台灣運動營養學會 運動營養認證\n▪️中華民國肥胖學會 體重管理專科認證",
     "avatar": "/images/avatar_2026-12.webp",
     "theme": "#9dd0e9",
     "background": "#000000",
@@ -330,7 +330,7 @@
     {
       "id": "GLdw4Y14dpsHZMVWnFr9",
       "type": "title",
-      "text": "如果你也想把減肥融入生活\n接下來是我會手把手教你的詳細內容⬇",
+      "text": "如果你也想把減肥融入生活\n接下來是營養師手把手帶你的內容⬇",
       "align": "center",
       "size": "sm",
       "color": "bright",
@@ -554,7 +554,7 @@
     {
       "id": "lBO2Sah8gSmlvWOINlqO",
       "type": "title",
-      "text": "如果你想找到符合自己生活模式\n舒服並能長期維持的減肥方式\n歡迎與我預約諮詢👇",
+      "text": "如果你想找到符合自己生活模式\n舒服並能長期維持的減肥方式\n歡迎預約營養師諮詢👇",
       "align": "center",
       "size": "md",
       "color": "bright",
