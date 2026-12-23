@@ -8,11 +8,11 @@ import BottomBar from "../components/BottomBar";
 import Analytics from "../components/Analytics";
 
 // 分享預覽圖用 JPG（LINE 對 WebP 支援不穩）
-const OG_IMAGE = pageUrl("/og/avatar.jpg");
+const OG_IMAGE = { url: pageUrl("/og/share_2026-12.jpg"), width: 1200, height: 630, alt: "Gary營養師｜開心吃，不復胖" };
 
 export async function generateMetadata() {
   const { profile } = await getSite();
-  const description = profile.description.replace(/\n/g, " ");
+  const description = profile.seoDescription || profile.description.replace(/\n/g, " ");
   return {
     metadataBase: new URL(SITE_ORIGIN),
     title: profile.seoTitle,
@@ -39,9 +39,20 @@ export default async function RootLayout({ children }) {
   const consultUrl = blocks
     .flatMap((b) => (b.type === "list" ? b.items : []))
     .find((it) => /consult/.test(it.url || ""))?.url;
+  // 給搜尋引擎看的「這個人是誰」
+  const personLd = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    name: profile.name,
+    jobTitle: "營養師",
+    url: pageUrl("/"),
+    image: pageUrl("/og/avatar.jpg"),
+    sameAs: social.map((s) => s.url).filter((u) => /^https?:/.test(u)),
+  };
   return (
     <html lang="zh-Hant-TW" className={notoSans.variable} style={{ "--theme": profile.theme, "--page-bg": profile.background }}>
       <body>
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(personLd) }} />
         <div className="page">
           <main className="container">{children}</main>
           <footer className="footer">
