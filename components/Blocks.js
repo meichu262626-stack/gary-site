@@ -117,6 +117,11 @@ function ListBlock({ b }) {
                 <a href={it.url} className={cls} target="_blank" rel="noopener noreferrer">
                   {inner}
                 </a>
+              ) : b.withDescription && it.description ? (
+                <details className={cls} open={i === 0}>
+                  <summary className="list-text">{it.text}</summary>
+                  <span className="list-desc">{it.description}</span>
+                </details>
               ) : (
                 <button type="button" className={cls}>
                   {inner}
@@ -170,6 +175,7 @@ function IntegrationBlock({ b, integrations }) {
             )}
           </div>
         </div>
+        {isIg && <span className="ig-cta">看 IG 作品 →</span>}
       </a>
     </div>
   );

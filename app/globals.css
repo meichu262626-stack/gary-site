@@ -1055,3 +1055,30 @@ body {
   .social-card-left { flex-basis: 130px; }
   .social-card-right { margin-left: 12px; }
 }
+
+/* 12-23 評審：手機第一屏要看得到「開心吃，不復胖」和加 LINE 按鈕，不被下方固定列蓋住 */
+@media (max-width: 479.98px) {
+  .profile-cover { height: 318px; }
+  .profile-name { top: 304px; }
+  .profile-cover-mask { top: -56px; }
+}
+
+/* IG 卡片下方補「看 IG」按鈕 */
+.ig-cta {
+  display: block;
+  margin-top: 14px;
+  padding: 10px 0;
+  border-radius: 10px;
+  background: var(--theme);
+  color: #0b0b0b;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* 問答：點題目才展開答案 */
+details.list-btn { display: block; cursor: pointer; }
+details.list-btn > summary { list-style: none; display: flex; align-items: center; justify-content: center; gap: 8px; }
+details.list-btn > summary::-webkit-details-marker { display: none; }
+details.list-btn > summary::after { content: "＋"; font-weight: 700; opacity: .8; }
+details.list-btn[open] > summary::after { content: "－"; }
+details.list-btn .list-desc { margin-top: 10px; text-align: left; }
