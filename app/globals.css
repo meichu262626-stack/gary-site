@@ -1082,3 +1082,7 @@ details.list-btn > summary::-webkit-details-marker { display: none; }
 details.list-btn > summary::after { content: "＋"; font-weight: 700; opacity: .8; }
 details.list-btn[open] > summary::after { content: "－"; }
 details.list-btn .list-desc { margin-top: 10px; text-align: left; }
+
+/* 最下面的預約諮詢按鈕改實心，跟底部固定列一樣，一看就是主要按鈕 */
+.list-btn[href*="/consult/"] { background: var(--theme); color: #0b0b0b; border-color: var(--theme); }
+.list-btn[href*="/consult/"] .list-icon { color: #0b0b0b; }
