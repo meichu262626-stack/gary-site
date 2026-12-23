@@ -8,7 +8,7 @@ import BottomBar from "../components/BottomBar";
 import Analytics from "../components/Analytics";
 
 // 分享預覽圖用 JPG（LINE 對 WebP 支援不穩）
-const OG_IMAGE = { url: pageUrl("/og/share_2026-12.jpg"), width: 1200, height: 630, alt: "Gary營養師｜開心吃，不復胖" };
+const OG_IMAGE = { url: pageUrl("/og/share_2026-12b.jpg"), width: 1200, height: 630, alt: "Gary營養師｜開心吃，不復胖" };
 
 export async function generateMetadata() {
   const { profile } = await getSite();
