@@ -1,13 +1,18 @@
+"use client";
+
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Icon } from "./icons";
 
 // 手機下方固定按鈕：免費資源、預約諮詢、加 LINE（參考包手營養師網站）
 export default function BottomBar({ lineUrl, consultUrl }) {
+  // 已經在免費資源頁時，左邊改成回首頁，不要連回同一頁
+  const onResources = (usePathname() || "").startsWith("/tab/about");
   return (
     <nav className="bottom-bar" aria-label="快速連結">
       <div className="bottom-bar-inner">
-        <Link href="/tab/about" className="bb-text">
-          免費資源
+        <Link href={onResources ? "/" : "/tab/about"} className="bb-text">
+          {onResources ? "回首頁" : "免費資源"}
         </Link>
         <a href={consultUrl} className="bb-main" target="_blank" rel="noopener noreferrer">
           預約免費諮詢

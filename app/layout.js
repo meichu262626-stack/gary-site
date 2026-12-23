@@ -6,6 +6,7 @@ const notoSans = Noto_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "
 import { getSite, SITE_ORIGIN, pageUrl } from "../lib/content";
 import BottomBar from "../components/BottomBar";
 import Analytics from "../components/Analytics";
+import ImagePreloader from "../components/ImagePreloader";
 
 // 分享預覽圖用 JPG（LINE 對 WebP 支援不穩）
 const OG_IMAGE = { url: pageUrl("/og/share_2026-12b.jpg"), width: 1200, height: 630, alt: "Gary營養師｜開心吃，不復胖" };
@@ -61,6 +62,7 @@ export default async function RootLayout({ children }) {
         </div>
         <BottomBar lineUrl={lineUrl} consultUrl={consultUrl} />
         <Analytics />
+        <ImagePreloader />
       </body>
     </html>
   );

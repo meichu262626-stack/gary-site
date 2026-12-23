@@ -68,7 +68,7 @@ function ImageBlock({ b }) {
               <MaybeLink url={it.url} className="img-link">
                 <div className="img-clip">
                   <div className="img-ratio" style={{ aspectRatio: ratio }}>
-                    <img src={it.image} alt="" loading="lazy" />
+                    <img src={it.image} alt="" loading="lazy" decoding="async" />
                   </div>
                 </div>
                 {it.text && (
@@ -151,7 +151,7 @@ function IntegrationBlock({ b, integrations }) {
             <p className="social-card-label">{isIg ? "Instagram" : "Threads"}</p>
             <div className="social-card-name">{data.title}</div>
             <div className="social-card-avatar">
-              <img src={data.avatar} alt={data.title} loading="lazy" />
+              <img src={data.avatar} alt={data.title} loading="lazy" decoding="async" />
             </div>
           </div>
           <div className="social-card-right">
@@ -160,7 +160,7 @@ function IntegrationBlock({ b, integrations }) {
                 {data.posts.map((p, i) =>
                   p.image ? (
                     <div key={i} className="ig-tile">
-                      <img src={p.image} alt="" loading="lazy" />
+                      <img src={p.image} alt="" loading="lazy" decoding="async" />
                     </div>
                   ) : (
                     <div key={i} className="ig-tile skeleton" />
@@ -188,7 +188,7 @@ function CollectionBlock({ b }) {
         <div key={i} className="collection-card">
           {it.image && (
             <a href={it.url} className="collection-img" target="_blank" rel="noopener noreferrer">
-              <img src={it.image} alt={it.text || ""} loading="lazy" />
+              <img src={it.image} alt={it.text || ""} loading="lazy" decoding="async" />
             </a>
           )}
           <a href={it.url} className="collection-link" target="_blank" rel="noopener noreferrer">
@@ -254,7 +254,7 @@ function ResourcesBlock({ b }) {
         {b.items.map((it, i) => (
           <MaybeLink key={i} url={it.url} className="res-card">
             <div className="res-img">
-              <img src={it.image} alt="" loading="lazy" />
+              <img src={it.image} alt="" loading="lazy" decoding="async" />
             </div>
             <span className="res-name">{it.text}</span>
           </MaybeLink>

@@ -14,7 +14,7 @@ export default function IgVideo({ code, title, cover }) {
   }
   return (
     <button type="button" className="igv-cover" onClick={() => setOn(true)} aria-label={`播放影片：${title || ""}`}>
-      <img src={cover} alt="" loading="lazy" />
+      <img src={cover} alt="" loading="lazy" decoding="async" />
       <span className="igv-play">▶</span>
     </button>
   );
