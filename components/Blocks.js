@@ -342,7 +342,25 @@ function PainBlock({ b }) {
   );
 }
 
+function NoteBlock({ b }) {
+  return <p className="note-small">{b.text}</p>;
+}
+
+// 收起來的區塊：點「看更多」才展開（照片不刪，只是先不佔版面）
+function MoreBlock({ b, integrations }) {
+  return (
+    <details className="more-box">
+      <summary className="more-summary">{b.label}</summary>
+      <div className="more-inner">
+        <Blocks blocks={b.blocks} integrations={integrations} plain />
+      </div>
+    </details>
+  );
+}
+
 const RENDERERS = {
+  note: NoteBlock,
+  more: MoreBlock,
   pain: PainBlock,
   quotes: QuotesBlock,
   hero: HeroBlock,
@@ -359,12 +377,22 @@ const RENDERERS = {
   collection: CollectionBlock,
 };
 
-export default function Blocks({ blocks, integrations }) {
+// 第一屏的開頭重點不淡入，一打開就看得到
+const NO_REVEAL = new Set(["hero"]);
+
+export default function Blocks({ blocks, integrations, plain }) {
   return (
     <div className="blocks">
       {blocks.map((b) => {
         const R = RENDERERS[b.type];
         if (!R) return null;
+        if (plain || NO_REVEAL.has(b.type)) {
+          return (
+            <div key={b.id} className="block">
+              <R b={b} integrations={integrations} />
+            </div>
+          );
+        }
         return (
           <Reveal key={b.id} className="block">
             <R b={b} integrations={integrations} />

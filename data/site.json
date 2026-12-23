@@ -259,29 +259,41 @@
       ]
     },
     {
-      "id": "mpewZDlWZMx9yb8iwNa0",
-      "type": "banner",
-      "items": [
-        {
-          "image": "/images/blocks_mpewZDlWZMx9yb8iwNa0_itemMap.O0VvIUfF9Wq_CggrIUuCB.image.webp"
-        }
-      ]
+      "id": "note-life-1223",
+      "type": "note",
+      "text": "個人結果，因人而異"
     },
     {
-      "id": "UQynodA5r9Mjqq2zyaYc",
-      "type": "square",
-      "items": [
+      "id": "more-life-1223",
+      "type": "more",
+      "label": "看更多學員的吃法和變化（3 組）",
+      "blocks": [
         {
-          "image": "/images/blocks_UQynodA5r9Mjqq2zyaYc_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp"
-        }
-      ]
-    },
-    {
-      "id": "sDAzXgCTpvSSUzzYzKZA",
-      "type": "square",
-      "items": [
+          "id": "mpewZDlWZMx9yb8iwNa0",
+          "type": "banner",
+          "items": [
+            {
+              "image": "/images/blocks_mpewZDlWZMx9yb8iwNa0_itemMap.O0VvIUfF9Wq_CggrIUuCB.image.webp"
+            }
+          ]
+        },
         {
-          "image": "/images/blocks_sDAzXgCTpvSSUzzYzKZA_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp"
+          "id": "UQynodA5r9Mjqq2zyaYc",
+          "type": "square",
+          "items": [
+            {
+              "image": "/images/blocks_UQynodA5r9Mjqq2zyaYc_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp"
+            }
+          ]
+        },
+        {
+          "id": "sDAzXgCTpvSSUzzYzKZA",
+          "type": "square",
+          "items": [
+            {
+              "image": "/images/blocks_sDAzXgCTpvSSUzzYzKZA_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp"
+            }
+          ]
         }
       ]
     },
@@ -410,15 +422,6 @@
       ]
     },
     {
-      "id": "IvHIRH2RlMb2CbGWXM0j",
-      "type": "square",
-      "items": [
-        {
-          "image": "/images/blocks_IvHIRH2RlMb2CbGWXM0j_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp"
-        }
-      ]
-    },
-    {
       "id": "VLeoSL0hBWIfNyJclXgj",
       "type": "title",
       "text": "小基數減脂",
@@ -436,19 +439,48 @@
       ]
     },
     {
-      "id": "xvZymU5vVryTEbUNTp99",
-      "type": "title",
-      "text": "長期維持體態",
-      "align": "center",
-      "size": "xl",
-      "bold": true
+      "id": "note-result-1223",
+      "type": "note",
+      "text": "個人結果，因人而異"
     },
     {
-      "id": "LjuB8zAoMpqRBugXMrHn",
-      "type": "square",
-      "items": [
+      "id": "more-result-1223",
+      "type": "more",
+      "label": "看更多學員成果（4 組）",
+      "blocks": [
         {
-          "image": "/images/blocks_LjuB8zAoMpqRBugXMrHn_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp"
+          "id": "tQlsRCRQdDqDDestZFR1-more",
+          "type": "title",
+          "text": "大基數減重",
+          "align": "center",
+          "size": "xl",
+          "bold": true
+        },
+        {
+          "id": "IvHIRH2RlMb2CbGWXM0j",
+          "type": "square",
+          "items": [
+            {
+              "image": "/images/blocks_IvHIRH2RlMb2CbGWXM0j_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp"
+            }
+          ]
+        },
+        {
+          "id": "xvZymU5vVryTEbUNTp99",
+          "type": "title",
+          "text": "長期維持體態",
+          "align": "center",
+          "size": "xl",
+          "bold": true
+        },
+        {
+          "id": "LjuB8zAoMpqRBugXMrHn",
+          "type": "square",
+          "items": [
+            {
+              "image": "/images/blocks_LjuB8zAoMpqRBugXMrHn_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp"
+            }
+          ]
         }
       ]
     },
@@ -498,7 +530,7 @@
     {
       "id": "qOqxS3vKWrhIjbXeepX5",
       "type": "title",
-      "html": "<p style=\"text-align:center\">我這邊有個一對一個人減脂測驗</p><p style=\"text-align:center\">大約 3分鐘能完成</p><p style=\"text-align:center\">做完我就能幫你找出目前卡關的原因</p><p style=\"text-align:center\">（如飲食、代謝或內分泌）</p><p style=\"text-align:center\"></p><p style=\"text-align:center\">你想做做看嗎？</p>",
+      "html": "<p style=\"text-align:center\">我這邊有個一對一個人減脂測驗</p><p style=\"text-align:center\">大約 3分鐘能完成</p><p style=\"text-align:center\">做完營養師幫你找出目前卡關的原因</p><p style=\"text-align:center\">（如飲食、代謝或內分泌）</p><p style=\"text-align:center\"></p><p style=\"text-align:center\">你想做做看嗎？</p>",
       "align": "center",
       "size": "md",
       "headerFill": "transparent",

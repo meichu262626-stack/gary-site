@@ -1086,3 +1086,12 @@ details.list-btn .list-desc { margin-top: 10px; text-align: left; }
 /* 最下面的預約諮詢按鈕改實心，跟底部固定列一樣，一看就是主要按鈕 */
 .list-btn[href*="/consult/"] { background: var(--theme); color: #0b0b0b; border-color: var(--theme); }
 .list-btn[href*="/consult/"] .list-icon { color: #0b0b0b; }
+
+/* 前後對比：小字說明＋看更多 */
+.note-small { text-align: center; font-size: 13px; color: #9a9a9a; margin: -6px 0 0; }
+.more-box { border: 1px solid #333; border-radius: 12px; }
+.more-summary { list-style: none; cursor: pointer; padding: 12px 16px; text-align: center; color: var(--theme); font-weight: 700; }
+.more-summary::-webkit-details-marker { display: none; }
+.more-summary::after { content: " ＋"; }
+.more-box[open] > .more-summary::after { content: " －"; }
+.more-inner { padding: 0 0 16px; }
