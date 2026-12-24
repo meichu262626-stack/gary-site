@@ -19,7 +19,7 @@ function inline(text) {
 }
 
 // 數字欄縮窄靠右，把寬度留給食物名稱；「熱量（大卡）」的單位排到第二行
-const isNum = (c) => /^([\d.,～]+|—)$/.test(c);
+const isNum = (c) => /^([\d.,～]+|—|看包裝)$/.test(c);
 
 // 換行只在指定的符號前後斷，不把詞切成兩半
 const chunks = (text, at) => {
@@ -69,7 +69,7 @@ export default function Markdown({ text }) {
             </thead>
             <tbody>
               {body.map((r, k) => (
-                <tr key={k}>{r.map((c, j) => <td key={j} className={cls(j)}>{chunks(c, /(?=＋|（)/)}</td>)}</tr>
+                <tr key={k}>{r.map((c, j) => <td key={j} className={cls(j)}>{chunks(c, /(?=＋|（)|(?<=，)/)}</td>)}</tr>
               ))}
             </tbody>
           </table>

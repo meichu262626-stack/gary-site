@@ -1,11 +1,11 @@
 import Link from "next/link";
 import ArticleTitle from "../../components/ArticleTitle";
 import NiceText from "../../components/NiceText";
-import { getArticles } from "../../lib/articles";
+import { getArticles, GROUPS } from "../../lib/articles";
 import { pageUrl } from "../../lib/content";
 
-const title = "外食減脂怎麼吃｜Gary營養師";
-const description = "超商、麥當勞、手搖飲、早餐、三餐外食怎麼搭。Gary營養師整理好的減脂吃法，照著點就可以。";
+const title = "減脂怎麼吃｜Gary營養師";
+const description = "超商、麥當勞、手搖飲怎麼點，全聯、好市多怎麼買，一餐要吃多少。Gary營養師整理好的減脂吃法，照著做就可以。";
 
 export const metadata = {
   title,
@@ -15,15 +15,23 @@ export const metadata = {
 };
 
 export default function Articles() {
+  const all = getArticles();
+  const lost = all.find((a) => !GROUPS.includes(a.group));
+  if (lost) throw new Error(`文章分類寫錯：${lost.title}`);
   return (
     <div className="article">
       <Link href="/" className="art-back">‹ 回首頁</Link>
-      <h1>外食減脂怎麼吃</h1>
-      {getArticles().map((a) => (
-        <Link key={a.slug} href={`/articles/${a.slug}/`} className="art-card">
-          <strong><ArticleTitle text={a.title} /></strong>
-          <span><NiceText text={a.description} /></span>
-        </Link>
+      <h1>減脂怎麼吃</h1>
+      {GROUPS.map((g) => (
+        <section key={g}>
+          <h2>{g}</h2>
+          {all.filter((a) => a.group === g).map((a) => (
+            <Link key={a.slug} href={`/articles/${a.slug}/`} className="art-card">
+              <strong><ArticleTitle text={a.title} /></strong>
+              <span><NiceText text={a.description} /></span>
+            </Link>
+          ))}
+        </section>
       ))}
     </div>
   );

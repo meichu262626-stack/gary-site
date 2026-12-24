@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ArticleTitle from "../../../components/ArticleTitle";
 import Markdown from "../../../components/Markdown";
-import { getArticle, getArticles } from "../../../lib/articles";
+import { getArticle, getArticles, getNext } from "../../../lib/articles";
 import { getSite, pageUrl } from "../../../lib/content";
 
 export const dynamicParams = false;
@@ -29,7 +29,7 @@ export default async function Article({ params }) {
   if (!a) notFound();
   const { social } = await getSite();
   const line = social.find((s) => s.platform === "line")?.url;
-  const others = getArticles().filter((x) => x.slug !== a.slug);
+  const others = getNext(a);
   const ld = {
     "@context": "https://schema.org",
     "@type": "Article",
@@ -53,7 +53,7 @@ export default async function Article({ params }) {
       {others.length > 0 && (
         <>
           <h2 className="art-more">接著看</h2>
-          {others.slice(0, 3).map((o) => (
+          {others.map((o) => (
             <Link key={o.slug} href={`/articles/${o.slug}/`} className="art-card">
               <strong><ArticleTitle text={o.title} /></strong>
             </Link>
