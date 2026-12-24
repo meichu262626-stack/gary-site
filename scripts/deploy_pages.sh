@@ -10,6 +10,10 @@ if [ "$(git branch --show-current)" != "main" ]; then echo "不在 main 分支�
 
 rm -rf out
 GITHUB_PAGES=1 NEXT_PUBLIC_GA_ID=${NEXT_PUBLIC_GA_ID:-G-7C4LRZXC1Z} SITE_URL=https://meichu262626-stack.github.io NEXT_TELEMETRY_DISABLED=1 npx next build
+# 網站上沒用到的圖不要傳上去（例如收起來的學員照），本機檔案不動
+for f in out/images/*; do
+  grep -q "$(basename "$f")" data/site.json || { echo "不上傳沒用到的圖：$(basename "$f")"; rm "$f"; }
+done
 touch out/.nojekyll   # 不加的話 GitHub 會忽略 _next 資料夾
 
 REMOTE=$(git remote get-url origin)

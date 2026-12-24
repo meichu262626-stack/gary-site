@@ -265,43 +265,6 @@
       "text": "個人結果，因人而異"
     },
     {
-      "id": "more-life-1223",
-      "type": "more",
-      "label": "看更多學員的吃法和變化（3 組）",
-      "blocks": [
-        {
-          "id": "mpewZDlWZMx9yb8iwNa0",
-          "type": "banner",
-          "items": [
-            {
-              "image": "/images/blocks_mpewZDlWZMx9yb8iwNa0_itemMap.O0VvIUfF9Wq_CggrIUuCB.image.webp",
-              "alt": "學員前後對比照和回饋訊息截圖"
-            }
-          ]
-        },
-        {
-          "id": "UQynodA5r9Mjqq2zyaYc",
-          "type": "square",
-          "items": [
-            {
-              "image": "/images/blocks_UQynodA5r9Mjqq2zyaYc_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp",
-              "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
-            }
-          ]
-        },
-        {
-          "id": "sDAzXgCTpvSSUzzYzKZA",
-          "type": "square",
-          "items": [
-            {
-              "image": "/images/blocks_sDAzXgCTpvSSUzzYzKZA_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp",
-              "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "RXn7vKKDH7UuPNQTmSKV",
       "type": "divider",
       "variant": "double",
@@ -413,24 +376,6 @@
       "type": "divider",
       "variant": "double",
       "borderWidth": "4px"
-    },
-    {
-      "id": "tQlsRCRQdDqDDestZFR1",
-      "type": "title",
-      "text": "大基數減重",
-      "align": "center",
-      "size": "xl",
-      "bold": true
-    },
-    {
-      "id": "udYAhlPwA4qoRqLNNuWA",
-      "type": "square",
-      "items": [
-        {
-          "image": "/images/blocks_udYAhlPwA4qoRqLNNuWA_itemMap.HCmmiHdTcKHHk7NUk5CiD.image.webp",
-          "alt": "大基數學員前後對比照和回饋訊息截圖"
-        }
-      ]
     },
     {
       "id": "VLeoSL0hBWIfNyJclXgj",
@@ -636,7 +581,7 @@
     {
       "id": "4VuIUStzcqCNlDqrJzeC",
       "type": "title",
-      "text": "諮詢名額有限，每週 8 位，額滿順延。",
+      "text": "諮詢免費，每週 8 位，額滿就排下一週。",
       "align": "center",
       "size": "sm",
       "bold": true
