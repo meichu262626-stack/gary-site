@@ -2,6 +2,9 @@ import Link from "next/link";
 import { Icon, InstagramWordmark } from "./icons";
 import Reveal from "./Reveal";
 import IgVideo from "./IgVideo";
+import ArticleTitle from "./ArticleTitle";
+import NiceText from "./NiceText";
+import { getArticles } from "../lib/articles";
 
 const TITLE_SIZES = { sm: "t-sm", md: "t-md", lg: "t-lg", xl: "t-xl" };
 
@@ -346,7 +349,59 @@ function NoteBlock({ b }) {
   return <p className="note-small">{b.text}</p>;
 }
 
-// 收起來的區塊：點「看更多」才展開（照片不刪，只是先不佔版面）
+// 首頁的文章入口：放幾篇標題，其他點「看全部」
+function ArticlesBlock({ b }) {
+  const all = getArticles();
+  return (
+    <section className="home-art">
+      <div className="res-head">
+        <h2 className="res-title">{b.title}</h2>
+        <Link href="/articles/" className="res-more">
+          看全部 <Icon name="chevronRight" size={14} />
+        </Link>
+      </div>
+      {b.slugs.map((slug) => {
+        const a = all.find((x) => x.slug === slug);
+        if (!a) throw new Error(`首頁文章入口找不到：${slug}`);
+        return (
+          <Link key={slug} href={`/articles/${slug}/`} className="art-card">
+            <strong><ArticleTitle text={a.title} /></strong>
+          </Link>
+        );
+      })}
+    </section>
+  );
+}
+
+// 諮詢三步驟（字裡的「|」是手機放不下時換行的地方）
+function StepsBlock({ b }) {
+  return (
+    <section className="steps">
+      <h3>{b.title}</h3>
+      <ol>
+        {b.items.map((it, i) => (
+          <li key={i}>
+            <b aria-hidden="true">{i + 1}</b>
+            <div>
+              <p>
+                {it.text.split("|").flatMap((t, j) => [j ? " " : "", <span key={j} className="chunk">{t}</span>])}
+              </p>
+              {it.note &&
+                (it.url ? (
+                  <a href={it.url} target="_blank" rel="noopener noreferrer">
+                    {it.note}
+                  </a>
+                ) : (
+                  <small>{it.note}</small>
+                ))}
+            </div>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
+
 // 計畫內容三張卡：字用真的文字，手機看得清楚
 function PlanBlock({ b }) {
   return (
@@ -356,7 +411,7 @@ function PlanBlock({ b }) {
           <img src={it.image} alt="" loading="lazy" decoding="async" />
           <div>
             <h3>{it.title}</h3>
-            <p>{it.text}</p>
+            <p><NiceText text={it.text} /></p>
           </div>
         </li>
       ))}
@@ -364,6 +419,7 @@ function PlanBlock({ b }) {
   );
 }
 
+// 收起來的區塊：點「看更多」才展開（照片不刪，只是先不佔版面）
 function MoreBlock({ b, integrations }) {
   return (
     <details className="more-box">
@@ -379,6 +435,8 @@ const RENDERERS = {
   note: NoteBlock,
   more: MoreBlock,
   plan: PlanBlock,
+  articles: ArticlesBlock,
+  steps: StepsBlock,
   pain: PainBlock,
   quotes: QuotesBlock,
   hero: HeroBlock,

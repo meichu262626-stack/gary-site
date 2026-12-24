@@ -1,4 +1,6 @@
 // 文章內文：只支援用得到的寫法（小標題、清單、表格、粗體、連結、圖片）
+import NiceText from "./NiceText";
+
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 function inline(text) {
@@ -12,7 +14,7 @@ function inline(text) {
           {l[1]}
         </a>
       );
-    return s;
+    return <NiceText key={i} text={s} />;
   });
 }
 
@@ -67,7 +69,7 @@ export default function Markdown({ text }) {
             </thead>
             <tbody>
               {body.map((r, k) => (
-                <tr key={k}>{r.map((c, j) => <td key={j} className={cls(j)}>{chunks(c, /(?=＋)/)}</td>)}</tr>
+                <tr key={k}>{r.map((c, j) => <td key={j} className={cls(j)}>{chunks(c, /(?=＋|（)/)}</td>)}</tr>
               ))}
             </tbody>
           </table>

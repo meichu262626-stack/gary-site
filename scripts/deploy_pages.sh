@@ -12,6 +12,9 @@ if [ "$(git branch --show-current)" != "main" ]; then echo "不在 main 分支�
 STUDENT="../學員圖_上線才放進去"
 [ -d "$STUDENT" ] && cp "$STUDENT"/* public/images/
 if git ls-files -ci --exclude-standard | grep -q "public/images"; then echo "有學員圖被加進倉庫，停止上線"; exit 1; fi
+# 文章先檢查（炸物、加工肉、不推薦品牌、組數和熱量對不對），有一個沒過就不上線
+CHECK="../工具/文章檢查.py"
+if [ -f "$CHECK" ]; then python3 "$CHECK" data/articles || { echo "文章檢查沒過，停止上線"; exit 1; }; fi
 # 網站用到的圖少一張就不上線
 for f in $(grep -oE '/images/[^"]+' data/site.json | sort -u); do [ -f "public$f" ] || { echo "少了圖：$f，停止上線"; exit 1; }; done
 

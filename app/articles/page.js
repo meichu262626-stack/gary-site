@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ArticleTitle from "../../components/ArticleTitle";
+import NiceText from "../../components/NiceText";
 import { getArticles } from "../../lib/articles";
 import { pageUrl } from "../../lib/content";
 
@@ -21,7 +22,7 @@ export default function Articles() {
       {getArticles().map((a) => (
         <Link key={a.slug} href={`/articles/${a.slug}/`} className="art-card">
           <strong><ArticleTitle text={a.title} /></strong>
-          <span>{a.description}</span>
+          <span><NiceText text={a.description} /></span>
         </Link>
       ))}
     </div>

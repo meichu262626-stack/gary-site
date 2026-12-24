@@ -6,11 +6,11 @@ import { FirstScreen, FollowBlock } from "./FirstScreen";
 // 個人資料 + 分頁標籤；首頁顯示主內容，/tab/<slug> 顯示該分頁內容（原頁也是同一頁切換）
 export default function ProfileTabs({ site, activeSlug }) {
   const page = activeSlug ? site.pages.find((p) => p.slug === activeSlug) : null;
-  // 草稿：新的第一屏（只有首頁換，免費資源頁照舊）
-  if (site.firstScreen && !page) {
+  // 首頁用新的第一屏；免費資源頁維持原本的樣子
+  if (!page) {
     return (
       <div className="home">
-        <FirstScreen site={site} variant={site.firstScreen} />
+        <FirstScreen site={site} />
         <Blocks blocks={site.blocks.filter((b) => b.type !== "hero" && b.type !== "stats")} integrations={site.integrations} />
         <FollowBlock site={site} />
       </div>

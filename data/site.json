@@ -91,7 +91,8 @@
         "text": "加 LINE 領免費減脂資源",
         "url": "https://line.me/R/ti/p/@555jxqvn",
         "note": "外食攻略、減脂菜單、營養筆記都在 LINE"
-      }
+      },
+      "who": "給常常外食、瘦了又胖回來的你"
     },
     {
       "id": "x-stats",
@@ -136,6 +137,16 @@
           "image": "/images/pagesBlocks_vc2NpUQB1oo8FHRcYdHhr_itemMap.YFFJQdMh_XCDYWAZNaDxG.image.webp",
           "url": "https://satisfying-apparel-5cc.notion.site/90-c53aedef0ba182cc96cf0162bc6bf2e9"
         }
+      ]
+    },
+    {
+      "id": "x-articles",
+      "type": "articles",
+      "title": "外食減脂怎麼吃",
+      "slugs": [
+        "low-calorie-bubble-tea",
+        "mcdonalds-fat-loss",
+        "7-11-fat-loss-breakfast"
       ]
     },
     {
@@ -567,6 +578,34 @@
       "bold": false
     },
     {
+      "id": "x-steps",
+      "type": "steps",
+      "title": "諮詢怎麼進行",
+      "items": [
+        {
+          "text": "預約前，先看一支|30 分鐘的免費教學影片",
+          "note": "加官方 LINE，傳「影片」就能看",
+          "url": "https://line.me/R/ti/p/@555jxqvn"
+        },
+        {
+          "text": "填寫你目前的狀況，選好時間"
+        },
+        {
+          "text": "線上一對一，跟營養師聊",
+          "note": "用 Google Meet，大約 1～1.5 小時"
+        }
+      ]
+    },
+    {
+      "id": "x-fit",
+      "type": "title",
+      "text": "適合 23 歲以上、願意花時間調整的人",
+      "align": "center",
+      "size": "sm",
+      "bold": true,
+      "color": "bright"
+    },
+    {
       "id": "lBO2Sah8gSmlvWOINlqO",
       "type": "title",
       "text": "如果你想找到符合自己生活模式\n舒服並能長期維持的減肥方式\n歡迎預約營養師諮詢👇",
@@ -591,7 +630,7 @@
     {
       "id": "4VuIUStzcqCNlDqrJzeC",
       "type": "title",
-      "text": "諮詢免費，每週 8 位，額滿就排下一週。",
+      "text": "每週 8 位，留給想認真調整的人，\n額滿就排下一週。",
       "align": "center",
       "size": "sm",
       "bold": true
@@ -599,7 +638,7 @@
     {
       "id": "x-noproduct",
       "type": "title",
-      "text": "諮詢不推銷任何產品，放心聊。",
+      "text": "諮詢免費，不推銷任何產品。",
       "align": "center",
       "size": "sm",
       "bold": false,
