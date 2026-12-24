@@ -6,7 +6,9 @@ import { useEffect } from "react";
 // 在 Google 分析：報表 → 參與 → 事件 → cta_click，看 cta_label（按了什麼）和 cta_area（在哪一區）
 const AREAS = [
   [".bottom-bar", "下方固定列"],
-  [".hero", "開頭大按鈕"],
+  [".fs, .hero", "第一屏"],
+  [".article", "文章"],
+  [".home-art", "首頁文章"],
   [".igv", "精選影片"],
   [".cover-buttons, .round-btn", "封面按鈕"],
   [".social", "社群圖示"],
@@ -18,6 +20,7 @@ const AREAS = [
   [".list", "按鈕清單"],
   [".img-card", "圖片"],
   [".modal", "彈窗"],
+  [".follow", "追蹤和分享"],
 ];
 
 export default function ClickTracker() {

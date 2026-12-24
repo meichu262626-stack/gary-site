@@ -1,12 +1,13 @@
 import { Icon } from "./icons";
 import HeaderButtons from "./HeaderButtons";
+import { consultLink } from "../lib/content";
 
 // 首頁第一屏：先講幫誰解決什麼，接著放按鈕，資格放後面。主按鈕是加 LINE（總指揮部 12-24 定）
 export function FirstScreen({ site }) {
   const { profile, blocks } = site;
   const hero = blocks.find((b) => b.type === "hero");
   const stats = blocks.find((b) => b.type === "stats");
-  const consultUrl = blocks.filter((b) => b.type === "list").flatMap((b) => b.items).find((it) => /consult/.test(it.url || ""))?.url;
+  const consultUrl = consultLink(site);
   return (
     <div className="fs">
       <div className="fs-photo">

@@ -3,7 +3,7 @@ import { Noto_Sans } from "next/font/google";
 
 // 英文字型放在自己網站上；中文用手機內建字型（iPhone 蘋方、Android 思源黑體），不用下載，開得快
 const notoSans = Noto_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-latin", display: "swap" });
-import { getSite, SITE_ORIGIN, pageUrl } from "../lib/content";
+import { getSite, SITE_ORIGIN, pageUrl, consultLink } from "../lib/content";
 import BottomBar from "../components/BottomBar";
 import Analytics from "../components/Analytics";
 import ImagePreloader from "../components/ImagePreloader";
@@ -29,17 +29,18 @@ export async function generateMetadata() {
     },
     twitter: { card: "summary_large_image", title: profile.seoTitle, description, images: [OG_IMAGE] },
     robots: { index: true, follow: true },
+    // Google 搜尋登記用：搬到自己的網址那天才設
+    ...(process.env.GOOGLE_SITE_VERIFICATION && { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }),
   };
 }
 
 export const viewport = { width: "device-width", initialScale: 1 };
 
 export default async function RootLayout({ children }) {
-  const { profile, social, blocks } = await getSite();
+  const site = await getSite();
+  const { profile, social } = site;
   const lineUrl = social.find((s) => s.platform === "line")?.url;
-  const consultUrl = blocks
-    .flatMap((b) => (b.type === "list" ? b.items : []))
-    .find((it) => /consult/.test(it.url || ""))?.url;
+  const consultUrl = consultLink(site);
   // 給搜尋引擎看的「這個人是誰」
   const personLd = {
     "@context": "https://schema.org",

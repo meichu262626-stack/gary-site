@@ -1081,9 +1081,9 @@ details.list-btn > summary::after { content: "＋"; font-weight: 700; opacity: .
 details.list-btn[open] > summary::after { content: "－"; }
 details.list-btn .list-desc { margin-top: 10px; text-align: left; }
 
-/* 最下面的預約諮詢按鈕改實心，跟底部固定列一樣，一看就是主要按鈕 */
-.list-btn[href*="/consult/"] { background: var(--theme); color: #0b0b0b; border-color: var(--theme); }
-.list-btn[href*="/consult/"] .list-icon { color: #0b0b0b; }
+/* 預約諮詢、開始測驗的按鈕改實心，跟底部固定列一樣，一看就是主要按鈕 */
+.list-btn.solid { background: var(--theme); color: #0b0b0b; border-color: var(--theme); }
+.list-btn.solid .list-icon { color: #0b0b0b; }
 
 /* 前後對比：小字說明＋看更多 */
 .note-small { text-align: center; font-size: 13px; color: #9a9a9a; margin: -6px 0 0; }
@@ -1097,8 +1097,6 @@ details.list-btn .list-desc { margin-top: 10px; text-align: left; }
 /* 12-24 評審：圖還沒載好時先有底色，不會像網站壞掉 */
 .img-ratio { background: #1a1d20; }
 .list-desc { white-space: pre-line; }
-/* 測驗開始按鈕：實心，一看就是按鈕 */
-.list-btn[href*="/q/"] { background: var(--theme); color: #0b0b0b; border-color: var(--theme); }
 /* 手指好按：點擊範圍加大，看起來位置不變 */
 .res-more { padding: 10px 0 10px 16px; margin: -10px 0; }
 .bb-text { padding: 12px 4px; margin: 0 -4px; }
@@ -1109,8 +1107,8 @@ details.list-btn:hover, details.list-btn:focus { background: transparent; color:
 details.list-btn .list-desc { color: #e6e6e6; }
 a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 @media (hover: none) {
-  a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):hover,
-  a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):focus { background: transparent; color: var(--theme); }
+  a.list-btn:not(.solid):hover,
+  a.list-btn:not(.solid):focus { background: transparent; color: var(--theme); }
 }
 
 /* 文章頁 */

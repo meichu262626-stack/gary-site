@@ -524,6 +524,7 @@
         {
           "text": "生活減肥法個人測驗",
           "image": "/images/blocks_GRlClJhUZEC1Xsf9dNKD_itemMap.QYYcBYN7tAVGUqAEKSHT-.image.webp",
+          "role": "quiz",
           "url": "https://tracking.dietitianbgg.fit/q/g"
         }
       ]
@@ -536,6 +537,7 @@
       "items": [
         {
           "text": "開始 3 分鐘測驗",
+          "role": "quiz",
           "url": "https://tracking.dietitianbgg.fit/q/g"
         }
       ]
@@ -623,6 +625,7 @@
         {
           "text": "預約免費諮詢",
           "animation": "pulse",
+          "role": "consult",
           "url": "https://tracking.dietitianbgg.fit/consult/g"
         }
       ]

@@ -11,7 +11,7 @@ export const metadata = {
   title,
   description,
   alternates: { canonical: pageUrl("/articles/") },
-  openGraph: { title, description, url: pageUrl("/articles/") },
+  openGraph: { title, description, url: pageUrl("/articles/"), images: [{ url: pageUrl("/og/share_2026-12b.jpg"), width: 1200, height: 630 }] },
 };
 
 export default function Articles() {

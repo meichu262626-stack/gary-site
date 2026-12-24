@@ -7,6 +7,14 @@ import { getSite, pageUrl } from "../../../lib/content";
 
 export const dynamicParams = false;
 
+// 按鈕跟內文最後叫人傳的關鍵字是同一份東西
+const GIFTS = { 外食: "外食菜單", 菜單: "減脂菜單", 早餐: "早餐懶人包" };
+function lineButton(a) {
+  const key = a.body.match(/傳「(.+?)」/)?.[1];
+  if (!GIFTS[key]) throw new Error(`文章結尾的關鍵字不對：${a.title}`);
+  return `加官方 LINE 領${GIFTS[key]}`;
+}
+
 export function generateStaticParams() {
   return getArticles().map((a) => ({ slug: a.slug }));
 }
@@ -48,7 +56,7 @@ export default async function Article({ params }) {
       <p className="art-meta">Gary營養師・{a.date.replaceAll("-", "/")}</p>
       <Markdown text={a.body} />
       <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
-        加官方 LINE 領菜單
+        {lineButton(a)}
       </a>
       {others.length > 0 && (
         <>

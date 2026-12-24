@@ -100,7 +100,7 @@ function ListBlock({ b }) {
         {b.items.map((it, i) => {
           const cls = `list-btn ${listFontClass(b.size, it.text)} ${b.size === "lg" ? "pad-lg" : ""} ${
             it.animation === "pulse" ? "pulse-soft" : ""
-          }`;
+          } ${it.role ? "solid" : ""}`;
           const inner = (
             <>
               {it.icon && (
