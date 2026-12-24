@@ -1095,3 +1095,22 @@ details.list-btn .list-desc { margin-top: 10px; text-align: left; }
 .more-summary::after { content: " ＋"; }
 .more-box[open] > .more-summary::after { content: " －"; }
 .more-inner { padding: 0 0 16px; }
+
+/* 12-24 評審：圖還沒載好時先有底色，不會像網站壞掉 */
+.img-ratio { background: #1a1d20; }
+.list-desc { white-space: pre-line; }
+/* 測驗開始按鈕：實心，一看就是按鈕 */
+.list-btn[href*="/q/"] { background: var(--theme); color: #0b0b0b; border-color: var(--theme); }
+/* 手指好按：點擊範圍加大，看起來位置不變 */
+.res-more { padding: 10px 0 10px 16px; margin: -10px 0; }
+.bb-text { padding: 12px 4px; margin: 0 -4px; }
+/* 問答整格都能點；手機點過不會整格變亮藍色 */
+details.list-btn > summary { margin: -12px -48px; padding: 12px 48px; }
+details.list-btn[open] > summary { margin-bottom: 0; padding-bottom: 0; }
+details.list-btn:hover, details.list-btn:focus { background: transparent; color: var(--theme); }
+details.list-btn .list-desc { color: #e6e6e6; }
+a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
+@media (hover: none) {
+  a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):hover,
+  a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):focus { background: transparent; color: var(--theme); }
+}

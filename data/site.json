@@ -325,7 +325,7 @@
     {
       "id": "zhLeY8Eo3mCqIg5JPtch",
       "type": "title",
-      "html": "<h3 style=\"text-align:center\"><strong>把你原本就會吃的食物</strong></h3><h3 style=\"text-align:center\"><strong>⬇</strong></h3><h3 style=\"text-align:center\"><strong>調成合適的比例與份量</strong></h3><h3 style=\"text-align:center\"><strong>⬇</strong></h3><h3 style=\"text-align:center\"><strong>配合好執行的小步驟</strong></h3><h3 style=\"text-align:center\"><strong>（睡眠、作息、活動量）</strong></h3><h3 style=\"text-align:center\"><strong>⬇</strong></h3><h3 style=\"text-align:center\"><strong>體重自然往下✅</strong></h3>",
+      "html": "<h3 style=\"text-align:center\"><strong>把你原本就會吃的食物</strong></h3><h3 style=\"text-align:center\"><strong>⬇</strong></h3><h3 style=\"text-align:center\"><strong>調成合適的比例與份量</strong></h3><h3 style=\"text-align:center\"><strong>⬇</strong></h3><h3 style=\"text-align:center\"><strong>配合好執行的小步驟</strong></h3><h3 style=\"text-align:center\"><strong>（睡眠、作息、活動量）</strong></h3><h3 style=\"text-align:center\"><strong>⬇</strong></h3><h3 style=\"text-align:center\"><strong>體重慢慢往下✅</strong></h3>",
       "align": "center",
       "size": "md",
       "color": "bright",
@@ -370,7 +370,7 @@
       "type": "banner",
       "items": [
         {
-          "image": "/images/blocks_0LD5eOnIsWVI8bPNKW8r_itemMap.J3deHXv42DVwrlkL_0uxQ.image.webp"
+          "image": "/images/card3_2026-12-24.webp"
         }
       ]
     },
@@ -515,11 +515,11 @@
         },
         {
           "text": "不吃晚餐瘦比較快嗎？",
-          "description": "很多人覺得不吃晚餐很神，因為初期體重狂掉，殊不知那只是水分。當水分排光，體重也就卡住了，而直接少掉一餐，雖然創造了熱量赤字，但這個『赤字』太大了，只會讓身體啟動『節能模式』降低代謝，而掉髮，睡不好、生理期不準時也一起送給你。"
+          "description": "很多人覺得不吃晚餐很神，因為初期體重狂掉，殊不知那只是水分。當水分排光，體重也就卡住了，而直接少掉一餐，雖然創造了熱量赤字，但這個『赤字』太大了，只會讓身體啟動『節能模式』降低代謝，長期下來還可能睡不好、精神變差。"
         },
         {
           "text": "減肥一定要運動嗎？",
-          "description": "絕大多數人減肥都不需要運動，上方的成功案例，多數都沒有運動習慣。運動只是減肥的加分項，而不是必須，當平常沒有運動習慣，而為了減肥開始運動，只會把自己搞得很累壓力又大反而影響減肥。"
+          "description": "很多人減肥一開始不需要靠運動，上方的成功案例，多數都沒有運動習慣。運動是減肥的加分項，而不是必須，當平常沒有運動習慣，而為了減肥突然大量運動，很容易把自己搞得很累壓力又大反而影響減肥，可以從走路開始就好。"
         },
         {
           "text": "減肥必須餐餐原型食物才能瘦嗎？",
@@ -530,7 +530,7 @@
     {
       "id": "qOqxS3vKWrhIjbXeepX5",
       "type": "title",
-      "html": "<p style=\"text-align:center\">我這邊有個一對一個人減脂測驗</p><p style=\"text-align:center\">大約 3分鐘能完成</p><p style=\"text-align:center\">做完營養師幫你找出目前卡關的原因</p><p style=\"text-align:center\">（如飲食、代謝或內分泌）</p><p style=\"text-align:center\"></p><p style=\"text-align:center\">你想做做看嗎？</p>",
+      "html": "<p style=\"text-align:center\">這裡有個一對一個人減脂測驗</p><p style=\"text-align:center\">大約 3分鐘能完成</p><p style=\"text-align:center\">做完營養師幫你找出目前卡關的原因</p><p style=\"text-align:center\">（如飲食、作息或生活習慣）</p><p style=\"text-align:center\"></p><p style=\"text-align:center\">你想做做看嗎？</p>",
       "align": "center",
       "size": "md",
       "headerFill": "transparent",
@@ -548,6 +548,18 @@
       ]
     },
     {
+      "id": "quiz-start-1224",
+      "type": "list",
+      "size": "lg",
+      "withDescription": false,
+      "items": [
+        {
+          "text": "開始 3 分鐘測驗",
+          "url": "https://tracking.dietitianbgg.fit/q/g"
+        }
+      ]
+    },
+    {
       "id": "Jj84404hgx0tU1yjfCc1",
       "type": "list",
       "size": "lg",
@@ -555,7 +567,7 @@
       "items": [
         {
           "text": "分析結果這裡看！",
-          "description": "做完測驗記得加入『 Gary 營養師官方 LINE』領取報告",
+          "description": "做完測驗加入官方 LINE\n就能領取報告",
           "icon": "line",
           "animation": "pulse",
           "url": "https://lin.ee/mqol4IP"
@@ -610,7 +622,7 @@
     {
       "id": "4VuIUStzcqCNlDqrJzeC",
       "type": "title",
-      "text": "諮詢名額有限，每週只收 8 位，額滿順延。",
+      "text": "諮詢名額有限，每週 8 位，額滿順延。",
       "align": "center",
       "size": "sm",
       "bold": true
