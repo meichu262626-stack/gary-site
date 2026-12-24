@@ -819,9 +819,7 @@ body {
   right: 0;
   bottom: 0;
   z-index: 40;
-  background: rgba(0, 0, 0, 0.88);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
+  background: #000; /* 不透明：半透明時會透出後面按鈕的綠色，看起來像壞掉 */
   border-top: 1px solid #222;
   padding-bottom: env(safe-area-inset-bottom);
 }
@@ -1162,7 +1160,9 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 .fs-sub { margin-top: 4px; font-size: 16px; line-height: 1.6; color: #cfcfcf; white-space: pre-line; }
 .fs-main { display: block; margin: 16px 0 0; padding: 15px; border-radius: 999px; background: var(--theme); color: #0b1a24; font-size: 18px; font-weight: 800; }
 .fs-second { display: inline-block; padding: 12px 8px 4px; font-size: 15px; color: #fff; text-decoration: underline; text-underline-offset: 4px; }
-.fs-stats { margin-top: 16px; }
+.fs-main.fs-green { background: #06863a; color: #fff; }
+.fs-trust { font-size: 15px; line-height: 1.6; color: #e6e6e6; }
+.fs-stats { margin-top: 14px; }
 .follow { margin-top: 28px; text-align: center; position: relative; }
 .follow h2 { font-size: 18px; font-weight: 700; color: #fff; }
 .follow .cover-buttons { position: static; justify-content: center; margin-top: 12px; }

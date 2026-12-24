@@ -2,7 +2,7 @@ import { Icon } from "./icons";
 import HeaderButtons from "./HeaderButtons";
 
 // 新的第一屏：先講幫誰解決什麼，再放按鈕，資格放後面。
-// a = 只動版面；b = 主按鈕換成預約諮詢，領資源改小字
+// a = 主按鈕是加 LINE（跟現在一樣），預約放小字；b = 主按鈕是預約諮詢，加 LINE 放小字
 export function FirstScreen({ site, variant }) {
   const { profile, blocks } = site;
   const hero = blocks.find((b) => b.type === "hero");
@@ -19,14 +19,15 @@ export function FirstScreen({ site, variant }) {
       {variant === "b" ? (
         <>
           <a href={site.consultUrl} className="fs-main" target="_blank" rel="noopener noreferrer">預約免費諮詢</a>
-          <a href={hero.cta.url} className="fs-second" target="_blank" rel="noopener noreferrer">還沒準備好？先領免費減脂資源</a>
+          <a href={hero.cta.url} className="fs-second" target="_blank" rel="noopener noreferrer">還沒準備好？先加 LINE 領免費減脂資源</a>
         </>
       ) : (
         <>
-          <a href={hero.cta.url} className="hero-cta" target="_blank" rel="noopener noreferrer">{hero.cta.text}</a>
-          <span className="hero-cta-note">{hero.cta.note}</span>
+          <a href={hero.cta.url} className="fs-main fs-green" target="_blank" rel="noopener noreferrer">{hero.cta.text}</a>
+          <a href={site.consultUrl} className="fs-second" target="_blank" rel="noopener noreferrer">想直接聊？預約免費諮詢</a>
         </>
       )}
+      {stats?.note && <p className="fs-trust">✓ {stats.note}</p>}
       {stats && (
         <div className="stats fs-stats">
           {stats.items.map((it, i) => (
@@ -38,7 +39,6 @@ export function FirstScreen({ site, variant }) {
         </div>
       )}
       <p className="profile-desc fs-desc">{profile.description}</p>
-      {stats?.note && <p className="stats-note">✓ {stats.note}</p>}
     </div>
   );
 }
