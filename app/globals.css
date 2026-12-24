@@ -1114,3 +1114,6 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
   a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):hover,
   a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):focus { background: transparent; color: var(--theme); }
 }
+/* 播放鍵移到標題下方，不壓到字 */
+.igv-play { top: 68%; }
+.list-text { white-space: pre-line; }
