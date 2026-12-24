@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ArticleTitle from "../../components/ArticleTitle";
 import { getArticles } from "../../lib/articles";
 import { pageUrl } from "../../lib/content";
 
@@ -19,7 +20,7 @@ export default function Articles() {
       <h1>外食減脂怎麼吃</h1>
       {getArticles().map((a) => (
         <Link key={a.slug} href={`/articles/${a.slug}/`} className="art-card">
-          <strong>{a.title}</strong>
+          <strong><ArticleTitle text={a.title} /></strong>
           <span>{a.description}</span>
         </Link>
       ))}
