@@ -32,7 +32,14 @@ touch out/.nojekyll   # 不加的話 GitHub 會忽略 _next 資料夾
 REMOTE=$(git remote get-url origin)
 cd out
 git init -q -b gh-pages
+# 借用旁邊倉庫已經有的檔案，推的時候只傳有變的，沒變的圖不重傳（要先 fetch 過 gh-pages，文章.sh 會做）
+(cd ../.git/objects && pwd) > .git/objects/info/alternates
 git add -A
 git -c user.name="$(git -C .. config user.name)" -c user.email="$(git -C .. config user.email)" commit -q -m "更新網站 $(date '+%Y-%m-%d %H:%M')"
+# 做一份索引，git 才分得出哪些已經在線上（12-24 試過：3.9 MB 變 0.6 MB）。做不成就照舊整包傳
+LIVE=$(git -C .. rev-parse -q --verify origin/gh-pages || true)
+if [ -n "$LIVE" ] && git update-ref refs/live "$LIVE" && git repack -adqb; then
+  echo "這次要傳 $(( $(git rev-list --use-bitmap-index --objects --disk-usage HEAD "^$LIVE") / 1024 )) KB（整個網站 $(( $(git rev-list --objects --disk-usage HEAD) / 1024 )) KB）"
+fi
 git push -q -f "$REMOTE" gh-pages
 echo "已推上 gh-pages"
