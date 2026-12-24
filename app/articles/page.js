@@ -25,6 +25,10 @@ export default function Articles() {
       <nav className="art-jump" aria-label="文章分類">
         {GROUPS.map((g, i) => <a key={g} href={`#g${i + 1}`}>{g}</a>)}
       </nav>
+      <Link href="/calorie/" className="art-card art-tool">
+        <strong>先算算看：減肥一天要吃多少熱量？</strong>
+        <span>輸入身高體重，馬上知道一天吃幾大卡、幾碗飯</span>
+      </Link>
       {GROUPS.map((g, i) => (
         <section key={g} id={`g${i + 1}`}>
           <h2>{g}</h2>

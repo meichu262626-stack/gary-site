@@ -8,6 +8,7 @@ export default async function sitemap() {
   return [
     { url: pageUrl("/"), lastModified: updated, changeFrequency: "weekly", priority: 1 },
     ...(getArticles().length ? [{ url: pageUrl("/articles/"), lastModified: updated, changeFrequency: "weekly", priority: 0.8 }] : []),
+    { url: pageUrl("/calorie/"), lastModified: updated, changeFrequency: "monthly", priority: 0.8 },
     ...getArticles().map((a) => ({ url: pageUrl(`/articles/${a.slug}/`), lastModified: a.updated || a.date, changeFrequency: "monthly", priority: 0.7 })),
     ...site.pages.flatMap((p) => [
       { url: pageUrl(`/tab/${p.slug}/`), lastModified: updated, changeFrequency: "monthly", priority: 0.8 },

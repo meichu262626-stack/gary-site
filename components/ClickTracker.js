@@ -7,7 +7,7 @@ import { useEffect } from "react";
 const AREAS = [
   [".bottom-bar", "下方固定列"],
   [".fs, .hero", "第一屏"],
-  [".calc", "熱量計算"],
+  [".calc-page, .art-tool", "熱量計算"],
   [".article", "文章"],
   [".home-art", "首頁文章"],
   [".igv", "精選影片"],

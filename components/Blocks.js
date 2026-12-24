@@ -369,6 +369,11 @@ function ArticlesBlock({ b }) {
           </Link>
         );
       })}
+      {b.tool && (
+        <Link href="/calorie/" className="art-card art-tool">
+          <strong><ArticleTitle text={b.tool} /></strong>
+        </Link>
+      )}
     </section>
   );
 }

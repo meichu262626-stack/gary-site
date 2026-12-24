@@ -1,4 +1,5 @@
 // 文章內文：只支援用得到的寫法（小標題、清單、表格、粗體、連結、圖片）
+import Link from "next/link";
 import NiceText from "./NiceText";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH || "";
@@ -14,6 +15,8 @@ function inline(text) {
           {l[1]}
         </a>
       );
+    const own = s.match(/^\[(.+)\]\((\/[a-z0-9/-]*)\)$/);
+    if (own) return <Link key={i} href={own[2]}>{own[1]}</Link>;
     return <NiceText key={i} text={s} />;
   });
 }

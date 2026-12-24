@@ -81,7 +81,7 @@ export default function CalorieCalc() {
                 <p className="calc-note">
                   {r.tight
                     ? "這是你的底線，不要再往下壓。想瘦快一點，每天多走路、加一點重量訓練比較有用。"
-                    : `分成三餐，一餐大約 ${kcal(r.meal)} 大卡，水果和鮮奶也算在裡面。`}
+                    : <>分成三餐，<span className="nb">一餐大約 {kcal(r.meal)} 大卡，</span><span className="nb">水果和鮮奶也算在裡面。</span></>}
                 </p>
                 <ul className="calc-day">
                   <li><b>蛋白質</b><span>{range(r.protein)} 公克<small>一餐 {range(r.proteinMeal)} 公克</small></span></li>
@@ -94,8 +94,8 @@ export default function CalorieCalc() {
             <dl className="calc-more">
               <div><dt>BMI</dt><dd>{r.bmi.toFixed(1)}（{r.level}）</dd></div>
               <div><dt>這個身高的正常體重</dt><dd>{r.normal[0]}～{r.normal[1]} 公斤</dd></div>
-              <div><dt>基礎代謝</dt><dd>{kcal(r.bmr)} 大卡</dd></div>
-              <div><dt>一天大約消耗（TDEE）</dt><dd>{kcal(r.tdee)} 大卡</dd></div>
+              <div><dt>基礎代謝率（BMR）</dt><dd>{kcal(r.bmr)} 大卡</dd></div>
+              <div><dt>一天大約用掉（TDEE）</dt><dd>{kcal(r.tdee)} 大卡</dd></div>
             </dl>
             {!r.thin && r.bmi < 24 && <p className="calc-tip">你的體重在正常範圍，慢慢瘦就好，不用餓。</p>}
             {r.old && <p className="calc-tip">65 歲以上想減重，先問醫師或營養師，肌肉才不會跟著掉。</p>}
