@@ -2,7 +2,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import ArticleTitle from "../../../components/ArticleTitle";
 import Markdown from "../../../components/Markdown";
-import { getArticle, getArticles, getNext } from "../../../lib/articles";
+import { getArticle, getArticles, getNext, shareImage } from "../../../lib/articles";
 import { getSite, pageUrl } from "../../../lib/content";
 
 export const dynamicParams = false;
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }) {
     title,
     description: a.description,
     alternates: { canonical: url },
-    openGraph: { type: "article", title, description: a.description, url, publishedTime: a.date, modifiedTime: a.updated || a.date, images: [pageUrl("/og/share_2026-12b.jpg")] },
+    openGraph: { type: "article", title, description: a.description, url, publishedTime: a.date, modifiedTime: a.updated || a.date, images: [{ url: pageUrl(shareImage(a.slug)), width: 1200, height: 630, alt: a.title }] },
   };
 }
 
@@ -47,7 +47,7 @@ export default async function Article({ params }) {
         "@type": "Article",
         headline: a.title,
         description: a.description,
-        image: pageUrl("/og/share_2026-12b.jpg"),
+        image: pageUrl(shareImage(a.slug)),
         datePublished: a.date,
         dateModified: a.updated || a.date,
         inLanguage: "zh-Hant-TW",

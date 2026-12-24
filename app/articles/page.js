@@ -22,8 +22,11 @@ export default function Articles() {
     <div className="article">
       <Link href="/" className="art-back">‹ 回首頁</Link>
       <h1>減肥怎麼吃</h1>
-      {GROUPS.map((g) => (
-        <section key={g}>
+      <nav className="art-jump" aria-label="文章分類">
+        {GROUPS.map((g, i) => <a key={g} href={`#g${i + 1}`}>{g}</a>)}
+      </nav>
+      {GROUPS.map((g, i) => (
+        <section key={g} id={`g${i + 1}`}>
           <h2>{g}</h2>
           {all.filter((a) => a.group === g).map((a) => (
             <Link key={a.slug} href={`/articles/${a.slug}/`} className="art-card">

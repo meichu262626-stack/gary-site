@@ -15,6 +15,9 @@ if git ls-files -ci --exclude-standard | grep -q "public/images"; then echo "有
 # 文章先檢查（炸物、加工肉、不推薦品牌、組數和熱量對不對），有一個沒過就不上線
 CHECK="../工具/文章檢查.py"
 if [ -f "$CHECK" ]; then python3 "$CHECK" data/articles || { echo "文章檢查沒過，停止上線"; exit 1; }; fi
+# 每篇文章的分享圖照現在的標題重做一次（標題改了，圖才會跟著改）
+SHARE="../工具/分享圖.mjs"
+if [ -f "$SHARE" ]; then node "$SHARE" | tail -1 || { echo "分享圖沒做好，停止上線"; exit 1; }; fi
 # 網站用到的圖少一張就不上線
 for f in $(grep -oE '/images/[^"]+' data/site.json | sort -u); do [ -f "public$f" ] || { echo "少了圖：$f，停止上線"; exit 1; }; done
 
