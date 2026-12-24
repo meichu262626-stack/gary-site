@@ -1114,3 +1114,26 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
   a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):hover,
   a.list-btn:not([href*="/consult/"]):not([href*="/q/"]):focus { background: transparent; color: var(--theme); }
 }
+
+/* 文章頁 */
+.article { padding: 20px 20px 32px; color: #ececec; font-size: 17px; line-height: 1.75; }
+.article h1 { font-size: 27px; line-height: 1.4; font-weight: 800; color: #fff; margin: 8px 0 6px; text-wrap: balance; }
+.article h2 { font-size: 21px; line-height: 1.45; font-weight: 700; color: var(--theme); margin: 32px 0 10px; text-wrap: balance; }
+.article h3 { font-size: 18px; font-weight: 700; color: #fff; margin: 22px 0 6px; }
+.art-back { display: inline-block; padding: 10px 0; color: var(--theme); font-size: 15px; }
+.art-meta { font-size: 14px; color: #a8a8a8; margin: 0 0 18px; }
+.art-body p, .art-body ul, .art-body ol { margin: 0 0 16px; }
+.art-body ul { list-style: disc; padding-left: 22px; }
+.art-body ol { list-style: decimal; padding-left: 24px; }
+.art-body li { margin-bottom: 6px; }
+.art-body a { color: var(--theme); text-decoration: underline; overflow-wrap: anywhere; }
+.art-body img { width: 100%; border-radius: 12px; margin: 0 0 16px; }
+.art-table { overflow-x: auto; margin: 0 0 18px; border: 1px solid #333; border-radius: 12px; }
+.art-table table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.5; }
+.art-table th, .art-table td { padding: 10px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid #2a2a2a; }
+.art-table th { background: #17191b; color: var(--theme); white-space: nowrap; }
+.art-table tr:last-child td { border-bottom: 0; }
+.art-line { display: block; margin: 28px 0 8px; padding: 14px; border-radius: 14px; background: #06863a; color: #fff; font-weight: 700; text-align: center; }
+.art-card { display: block; padding: 14px 16px; margin-top: 12px; border: 1px solid #333; border-radius: 12px; background: #121314; }
+.art-card strong { display: block; color: #fff; line-height: 1.5; }
+.art-card span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.6; color: #b5b5b5; }
