@@ -1138,6 +1138,7 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 .nowrap { white-space: nowrap; }
 .art-table th { background: #17191b; color: var(--theme); white-space: nowrap; }
 .art-table tr:last-child td { border-bottom: 0; }
+.art-care { text-wrap: pretty; margin: 24px 0 0; padding: 12px 14px; border: 1px solid #444; border-radius: 10px; font-size: 15px; line-height: 1.7; color: #d6d6d6; }
 .art-line { display: block; margin: 28px 0 8px; padding: 14px; border-radius: 14px; background: #06863a; color: #fff; font-weight: 700; text-align: center; }
 .art-card { display: block; padding: 14px 16px; margin-top: 12px; border: 1px solid #333; border-radius: 12px; background: #121314; }
 .art-card strong { display: block; color: #fff; line-height: 1.5; }
