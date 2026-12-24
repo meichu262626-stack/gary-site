@@ -5,6 +5,9 @@ set -euo pipefail
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/node/bin:$PATH"
 
+# 草稿分支不能上線
+if [ "$(git branch --show-current)" != "main" ]; then echo "不在 main 分支，停止上線"; exit 1; fi
+
 rm -rf out
 GITHUB_PAGES=1 NEXT_PUBLIC_GA_ID=${NEXT_PUBLIC_GA_ID:-G-7C4LRZXC1Z} SITE_URL=https://meichu262626-stack.github.io NEXT_TELEMETRY_DISABLED=1 npx next build
 touch out/.nojekyll   # 不加的話 GitHub 會忽略 _next 資料夾
