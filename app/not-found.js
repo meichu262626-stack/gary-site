@@ -10,7 +10,7 @@ export default function NotFound() {
       <p>網址可能打錯了，或是這一頁已經搬走。從這裡繼續看：</p>
       {[
         ["/", "回首頁"],
-        ["/articles/", "減脂怎麼吃"],
+        ["/articles/", "減肥怎麼吃"],
         ["/tab/about/", "免費資源"],
       ].map(([href, text]) => (
         <Link key={href} href={href} className="art-card">

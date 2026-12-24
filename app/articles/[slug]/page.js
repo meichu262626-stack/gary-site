@@ -28,7 +28,7 @@ export async function generateMetadata({ params }) {
     title,
     description: a.description,
     alternates: { canonical: url },
-    openGraph: { type: "article", title, description: a.description, url, publishedTime: a.date, images: [pageUrl("/og/share_2026-12b.jpg")] },
+    openGraph: { type: "article", title, description: a.description, url, publishedTime: a.date, modifiedTime: a.updated || a.date, images: [pageUrl("/og/share_2026-12b.jpg")] },
   };
 }
 
@@ -38,22 +38,34 @@ export default async function Article({ params }) {
   const { social } = await getSite();
   const line = social.find((s) => s.platform === "line")?.url;
   const others = getNext(a);
+  const url = pageUrl(`/articles/${a.slug}/`);
+  // 給搜尋引擎看的：這是一篇文章、誰寫的、哪天寫的，還有它在網站的哪一層
   const ld = {
     "@context": "https://schema.org",
-    "@type": "Article",
-    headline: a.title,
-    description: a.description,
-    datePublished: a.date,
-    inLanguage: "zh-Hant-TW",
-    author: { "@type": "Person", name: "Gary營養師", jobTitle: "營養師", url: pageUrl("/") },
-    mainEntityOfPage: pageUrl(`/articles/${a.slug}/`),
+    "@graph": [
+      {
+        "@type": "Article",
+        headline: a.title,
+        description: a.description,
+        image: pageUrl("/og/share_2026-12b.jpg"),
+        datePublished: a.date,
+        dateModified: a.updated || a.date,
+        inLanguage: "zh-Hant-TW",
+        author: { "@type": "Person", name: "Gary營養師", jobTitle: "營養師", url: pageUrl("/") },
+        mainEntityOfPage: url,
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [["Gary營養師", "/"], ["減肥怎麼吃", "/articles/"], [a.title, `/articles/${a.slug}/`]].map(([name, p], i) => ({ "@type": "ListItem", position: i + 1, name, item: pageUrl(p) })),
+      },
+    ],
   };
   return (
     <article className="article">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
       <Link href="/articles/" className="art-back">‹ 看全部文章</Link>
       <h1><ArticleTitle text={a.title} /></h1>
-      <p className="art-meta">Gary營養師・{a.date.replaceAll("-", "/")}</p>
+      <p className="art-meta">Gary營養師・{(a.updated || a.date).replaceAll("-", "/")}{a.updated ? " 更新" : ""}</p>
       <Markdown text={a.body} />
       <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
         {lineButton(a)}

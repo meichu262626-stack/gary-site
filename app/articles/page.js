@@ -4,8 +4,8 @@ import NiceText from "../../components/NiceText";
 import { getArticles, GROUPS } from "../../lib/articles";
 import { pageUrl } from "../../lib/content";
 
-const title = "減脂怎麼吃｜Gary營養師";
-const description = "超商、麥當勞、手搖飲怎麼點，全聯、好市多怎麼買，一餐要吃多少。Gary營養師整理好的減脂吃法，照著做就可以。";
+const title = "減肥怎麼吃？外食、超商、自己煮的減脂吃法｜Gary營養師";
+const description = "減肥怎麼吃？超商、麥當勞、手搖飲怎麼點，全聯、好市多怎麼買，一餐要吃多少。Gary營養師整理好的減脂吃法，照著做就可以。";
 
 export const metadata = {
   title,
@@ -21,7 +21,7 @@ export default function Articles() {
   return (
     <div className="article">
       <Link href="/" className="art-back">‹ 回首頁</Link>
-      <h1>減脂怎麼吃</h1>
+      <h1>減肥怎麼吃</h1>
       {GROUPS.map((g) => (
         <section key={g}>
           <h2>{g}</h2>
