@@ -68,7 +68,7 @@ function ImageBlock({ b }) {
               <MaybeLink url={it.url} className="img-link">
                 <div className="img-clip">
                   <div className="img-ratio" style={{ aspectRatio: ratio }}>
-                    <img src={it.image} alt="" loading="lazy" decoding="async" />
+                    <img src={it.image} alt={it.alt || ""} loading="lazy" decoding="async" />
                   </div>
                 </div>
                 {it.text && (
@@ -187,8 +187,8 @@ function CollectionBlock({ b }) {
       {b.items.map((it, i) => (
         <div key={i} className="collection-card">
           {it.image && (
-            <a href={it.url} className="collection-img" target="_blank" rel="noopener noreferrer">
-              <img src={it.image} alt={it.text || ""} loading="lazy" decoding="async" />
+            <a href={it.url} className="collection-img" target="_blank" rel="noopener noreferrer" tabIndex={-1} aria-hidden="true">
+              <img src={it.image} alt="" loading="lazy" decoding="async" />
             </a>
           )}
           <a href={it.url} className="collection-link" target="_blank" rel="noopener noreferrer">
@@ -209,7 +209,7 @@ function CollectionBlock({ b }) {
 function HeroBlock({ b }) {
   return (
     <div className="hero">
-      <h1 className="hero-title">{b.title}</h1>
+      <h2 className="hero-title">{b.title}</h2>
       {b.sub && <p className="hero-sub">{b.sub}</p>}
       {b.cta && (
         <>

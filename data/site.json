@@ -254,7 +254,8 @@
       "type": "banner",
       "items": [
         {
-          "image": "/images/blocks_qvDx4eqxjeW7Yy3fg3Ez_itemMap.tTTtfJcgl8lv7gdQAU7kO.image.webp"
+          "image": "/images/blocks_qvDx4eqxjeW7Yy3fg3Ez_itemMap.tTTtfJcgl8lv7gdQAU7kO.image.webp",
+          "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
         }
       ]
     },
@@ -273,7 +274,8 @@
           "type": "banner",
           "items": [
             {
-              "image": "/images/blocks_mpewZDlWZMx9yb8iwNa0_itemMap.O0VvIUfF9Wq_CggrIUuCB.image.webp"
+              "image": "/images/blocks_mpewZDlWZMx9yb8iwNa0_itemMap.O0VvIUfF9Wq_CggrIUuCB.image.webp",
+              "alt": "學員前後對比照和回饋訊息截圖"
             }
           ]
         },
@@ -282,7 +284,8 @@
           "type": "square",
           "items": [
             {
-              "image": "/images/blocks_UQynodA5r9Mjqq2zyaYc_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp"
+              "image": "/images/blocks_UQynodA5r9Mjqq2zyaYc_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp",
+              "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
             }
           ]
         },
@@ -291,7 +294,8 @@
           "type": "square",
           "items": [
             {
-              "image": "/images/blocks_sDAzXgCTpvSSUzzYzKZA_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp"
+              "image": "/images/blocks_sDAzXgCTpvSSUzzYzKZA_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp",
+              "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
             }
           ]
         }
@@ -336,7 +340,8 @@
       "type": "square",
       "items": [
         {
-          "image": "/images/blocks_prCB3L9dRoKaErvHdUWD_itemMap.fn-hjUivIB0yVX5o4Ss4K.image.webp"
+          "image": "/images/blocks_prCB3L9dRoKaErvHdUWD_itemMap.fn-hjUivIB0yVX5o4Ss4K.image.webp",
+          "alt": "Gary營養師拿麥克風演講，圖上寫著：打造生活化減脂，不節食、不計算熱量、不瘋狂運動也能穩定掉脂。累積超過百位學員，包含外食族、作息不規律、反覆復胖"
         }
       ]
     },
@@ -370,7 +375,8 @@
       "type": "banner",
       "items": [
         {
-          "image": "/images/card3_2026-12-24.webp"
+          "image": "/images/card3_2026-12-24.webp",
+          "alt": "計畫內容三張卡：客製化飲食計劃，根據你的體質與目標量身打造；科學方法、持久減重；專業指導與持續支持，營養師全程陪伴"
         }
       ]
     },
@@ -379,10 +385,12 @@
       "type": "double",
       "items": [
         {
-          "image": "/images/blocks_VSdHpN1X5kyX6jfMCCxI_itemMap.L9tj_SzfumPQ0ImcP57nn.image.webp"
+          "image": "/images/blocks_VSdHpN1X5kyX6jfMCCxI_itemMap.L9tj_SzfumPQ0ImcP57nn.image.webp",
+          "alt": "系統化實戰工具包：學員訊息和飲食紀錄截圖"
         },
         {
-          "image": "/images/blocks_VSdHpN1X5kyX6jfMCCxI_itemMap.hngg-9gKCOvKOIlBO0LVO.image.webp"
+          "image": "/images/blocks_VSdHpN1X5kyX6jfMCCxI_itemMap.hngg-9gKCOvKOIlBO0LVO.image.webp",
+          "alt": "一對一動態修正資源：學員訊息和飲食紀錄截圖"
         }
       ]
     },
@@ -391,10 +399,12 @@
       "type": "double",
       "items": [
         {
-          "image": "/images/blocks_Y4OjQRNpjheMfKWlGojp_itemMap.L9tj_SzfumPQ0ImcP57nn.image.webp"
+          "image": "/images/blocks_Y4OjQRNpjheMfKWlGojp_itemMap.L9tj_SzfumPQ0ImcP57nn.image.webp",
+          "alt": "全方位安心陪伴體系：學員訊息和飲食紀錄截圖"
         },
         {
-          "image": "/images/blocks_Y4OjQRNpjheMfKWlGojp_itemMap.hngg-9gKCOvKOIlBO0LVO.image.webp"
+          "image": "/images/blocks_Y4OjQRNpjheMfKWlGojp_itemMap.hngg-9gKCOvKOIlBO0LVO.image.webp",
+          "alt": "打造可維持不復胖習慣：學員訊息和飲食紀錄截圖"
         }
       ]
     },
@@ -417,7 +427,8 @@
       "type": "square",
       "items": [
         {
-          "image": "/images/blocks_udYAhlPwA4qoRqLNNuWA_itemMap.HCmmiHdTcKHHk7NUk5CiD.image.webp"
+          "image": "/images/blocks_udYAhlPwA4qoRqLNNuWA_itemMap.HCmmiHdTcKHHk7NUk5CiD.image.webp",
+          "alt": "大基數學員前後對比照和回饋訊息截圖"
         }
       ]
     },
@@ -434,7 +445,8 @@
       "type": "square",
       "items": [
         {
-          "image": "/images/blocks_y7ePmGElDmwM6FS1WBRd_itemMap.fPWIRLz0lVpUEcKbBAg-l.image.webp"
+          "image": "/images/blocks_y7ePmGElDmwM6FS1WBRd_itemMap.fPWIRLz0lVpUEcKbBAg-l.image.webp",
+          "alt": "小基數學員前後對比照和回饋訊息截圖"
         }
       ]
     },
@@ -461,7 +473,8 @@
           "type": "square",
           "items": [
             {
-              "image": "/images/blocks_IvHIRH2RlMb2CbGWXM0j_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp"
+              "image": "/images/blocks_IvHIRH2RlMb2CbGWXM0j_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp",
+              "alt": "大基數學員前後對比照和回饋訊息截圖"
             }
           ]
         },
@@ -478,7 +491,8 @@
           "type": "square",
           "items": [
             {
-              "image": "/images/blocks_LjuB8zAoMpqRBugXMrHn_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp"
+              "image": "/images/blocks_LjuB8zAoMpqRBugXMrHn_itemMap.6WK9RgSHUMzsnx91V_CP7.image.webp",
+              "alt": "長期維持體態的學員前後對比照和回饋訊息截圖"
             }
           ]
         }
