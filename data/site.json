@@ -1,7 +1,7 @@
 {
   "profile": {
     "name": "Gary營養師",
-    "description": "▪️國家高考合格營養師\n▪️NASM-CPT 美國運動醫學院教練\n▪️台灣運動營養學會 運動營養認證\n▪️中華民國肥胖學會 體重管理專科認證",
+    "description": "國家高考合格營養師\nNASM-CPT 美國運動醫學院教練\n台灣運動營養學會 運動營養認證\n中華民國肥胖學會 體重管理專科認證",
     "avatar": "/images/avatar_2026-12.webp",
     "theme": "#9dd0e9",
     "background": "#000000",
@@ -46,7 +46,7 @@
   "integrations": {
     "threads": {
       "title": "𝐆𝐚𝐫𝐲｜𝟏𝟖𝟎營養師",
-      "description": "💡幫助百位學員 開心吃不復胖\n▪️國家營養師 體重管理專科認證\n▪️NASM-CPT 美國運動醫學院教練\n▪️45頁營養筆記 點擊下方連結領取",
+      "description": "💡幫助百位學員 開心吃不復胖\n國家營養師 體重管理專科認證\nNASM-CPT 美國運動醫學院教練\n45頁營養筆記 點擊下方連結領取",
       "avatar": "/images/threads_v_t51.2885-19_464264571_410586062104407_964067145397412101_n.webp",
       "followers": 209850
     },
