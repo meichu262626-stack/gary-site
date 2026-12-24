@@ -37,7 +37,7 @@ const BODY = `## BMI 多少算正常？
 - **基礎代謝率（BMR）**：躺著不動，心跳、呼吸、維持體溫就要用掉的熱量
 - **TDEE**：再加上走路、工作、運動，一整天總共用掉的熱量
 
-減肥就是吃得比 TDEE 少一點。過重的人一天少 300～500 大卡，體重正常的人少 200～300 大卡，慢慢來比較撐得住。
+減肥就是吃得比 TDEE 少一點。過重的人一天少 300～500 大卡，體重正常的人少 200～300 大卡，慢慢來比較撐得住。坐著上班的人會先碰到底線，常常只少 200 多大卡，這樣就好，其他靠多走路。
 
 ## 為什麼不能吃太少？
 
@@ -46,7 +46,10 @@ const BODY = `## BMI 多少算正常？
 ## 常見問題
 
 **算出來的數字準嗎？**
-這是用公式估的，每個人會差一點。照著吃兩到三週，體重沒動，先看飲料、點心和醬有沒有算進去。都算了還是沒動，就每天多走 20 分鐘。
+這是用公式估的，每個人會差一點。照著吃，先看四週，一個月少 1 公斤左右就算正常。體重沒動，先看飲料、點心、醬和油有沒有算進去。都算了還是沒動，就每天多走 20 分鐘。
+
+**怎麼跟文章裡的「體重 × 1.2」不一樣？**
+體重比較重的人，這裡用 BMI 27 的體重算蛋白質，數字會少一點，比較吃得到。
 
 **活動量要選哪一個？**
 拿不定就選比較少的那一個。大部分上班族選「大部分時間坐著」就好。
@@ -54,7 +57,7 @@ const BODY = `## BMI 多少算正常？
 **一定要每天算熱量嗎？**
 不用。先知道自己大概吃多少，再學會一餐怎麼抓，之後看著盤子就會了。
 
-**懷孕、生病的人可以照這個減嗎？**
+**懷孕、剛生完、生病的人可以照這個減嗎？**
 不行。懷孕、哺乳、有慢性病或正在用藥的人，先問醫師或營養師。`;
 
 const NEXT = ["hand-portion-guide", "protein-per-meal", "eating-out-fat-loss-menu"];
@@ -67,11 +70,7 @@ export default async function Calorie() {
       <Link href="/articles/" className="art-back">‹ 看全部文章</Link>
       <h1><ArticleTitle text={name} /></h1>
       <p className="calc-lead">填完按「算一算」。<span className="nb">數字只在你的手機裡算，不會傳出去。</span></p>
-      <CalorieCalc />
-      <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
-        知道要吃多少了，加 LINE 領減脂菜單
-      </a>
-      <p className="calc-line">加入後傳「菜單」，領 22 頁減脂菜單。</p>
+      <CalorieCalc line={line} />
       <Markdown text={BODY} />
       <h2 className="art-more">接著看</h2>
       {NEXT.map((slug) => {
