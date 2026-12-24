@@ -347,6 +347,23 @@ function NoteBlock({ b }) {
 }
 
 // 收起來的區塊：點「看更多」才展開（照片不刪，只是先不佔版面）
+// 計畫內容三張卡：字用真的文字，手機看得清楚
+function PlanBlock({ b }) {
+  return (
+    <ul className="plan">
+      {b.items.map((it) => (
+        <li key={it.title}>
+          <img src={it.image} alt="" loading="lazy" decoding="async" />
+          <div>
+            <h3>{it.title}</h3>
+            <p>{it.text}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
+  );
+}
+
 function MoreBlock({ b, integrations }) {
   return (
     <details className="more-box">
@@ -361,6 +378,7 @@ function MoreBlock({ b, integrations }) {
 const RENDERERS = {
   note: NoteBlock,
   more: MoreBlock,
+  plan: PlanBlock,
   pain: PainBlock,
   quotes: QuotesBlock,
   hero: HeroBlock,

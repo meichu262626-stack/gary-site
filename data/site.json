@@ -334,12 +334,23 @@
       "bold": true
     },
     {
-      "id": "0LD5eOnIsWVI8bPNKW8r",
-      "type": "banner",
+      "id": "plan-cards-1224",
+      "type": "plan",
       "items": [
         {
-          "image": "/images/card3_2026-12-24.webp",
-          "alt": "計畫內容三張卡：客製化飲食計劃，根據你的體質與目標量身打造；科學方法、持久減重；專業指導與持續支持，營養師全程陪伴"
+          "image": "/images/plan_1.webp",
+          "title": "客製化飲食計畫",
+          "text": "根據你的體質與目標，量身打造專屬飲食方案，讓減肥不再困難。"
+        },
+        {
+          "image": "/images/plan_2.webp",
+          "title": "科學方法、持久減重",
+          "text": "使用科學的減肥法則，幫助你穩定減重，避免反彈，達到持久效果。"
+        },
+        {
+          "image": "/images/plan_3.webp",
+          "title": "專業指導與持續支持",
+          "text": "專業營養師全程陪伴，提供實用的減重知識與情緒管理支持，陪你達成目標。"
         }
       ]
     },
