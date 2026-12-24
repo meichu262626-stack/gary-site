@@ -1132,7 +1132,9 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 .art-table th small { display: block; font-size: 12px; font-weight: 500; color: #a8a8a8; }
 .art-table .num { width: 1%; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
 .art-table .short { width: 1%; white-space: nowrap; }
-.art-title-part, .chunk { display: inline-block; }
+.art-title-part, .art-title-clause, .chunk { display: inline-block; }
+/* 內文裡的連結：看起來一樣大，手指好按一點 */
+.article :is(p, li) a:not([class]) { padding: 10px 2px; margin: -10px -2px; }
 .nowrap { white-space: nowrap; }
 .art-table th { background: #17191b; color: var(--theme); white-space: nowrap; }
 .art-table tr:last-child td { border-bottom: 0; }
