@@ -1137,3 +1137,6 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 .art-card { display: block; padding: 14px 16px; margin-top: 12px; border: 1px solid #333; border-radius: 12px; background: #121314; }
 .art-card strong { display: block; color: #fff; line-height: 1.5; }
 .art-card span { display: block; margin-top: 4px; font-size: 14px; line-height: 1.6; color: #b5b5b5; }
+/* 播放鍵移到標題下方，不壓到字 */
+.igv-play { top: 68%; }
+.list-text { white-space: pre-line; }

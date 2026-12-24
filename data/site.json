@@ -265,43 +265,6 @@
       "text": "個人結果，因人而異"
     },
     {
-      "id": "more-life-1223",
-      "type": "more",
-      "label": "看更多學員的吃法和變化（3 組）",
-      "blocks": [
-        {
-          "id": "mpewZDlWZMx9yb8iwNa0",
-          "type": "banner",
-          "items": [
-            {
-              "image": "/images/blocks_mpewZDlWZMx9yb8iwNa0_itemMap.O0VvIUfF9Wq_CggrIUuCB.image.webp",
-              "alt": "學員前後對比照和回饋訊息截圖"
-            }
-          ]
-        },
-        {
-          "id": "UQynodA5r9Mjqq2zyaYc",
-          "type": "square",
-          "items": [
-            {
-              "image": "/images/blocks_UQynodA5r9Mjqq2zyaYc_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp",
-              "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
-            }
-          ]
-        },
-        {
-          "id": "sDAzXgCTpvSSUzzYzKZA",
-          "type": "square",
-          "items": [
-            {
-              "image": "/images/blocks_sDAzXgCTpvSSUzzYzKZA_itemMap.aXrmJTiQCMCsrQ-Bg8FWp.image.webp",
-              "alt": "學員前後對比照、飲食紀錄照片和回饋訊息截圖"
-            }
-          ]
-        }
-      ]
-    },
-    {
       "id": "RXn7vKKDH7UuPNQTmSKV",
       "type": "divider",
       "variant": "double",
@@ -320,7 +283,7 @@
     {
       "id": "10cTmu6nytPG5ICFhSsZ",
       "type": "title",
-      "text": "1. 建立正確觀念，明白減肥底層邏輯\n2. 從生活出發，建立屬於自己的減肥計劃\n3. 在營養師的帶領下，陪你找到平衡點，\n開心減重不復胖",
+      "text": "1. 建立正確觀念，明白減肥底層邏輯\n2. 從生活出發，建立屬於自己的減肥計畫\n3. 在營養師的帶領下，陪你找到平衡點，\n開心減重不復胖",
       "align": "center",
       "size": "sm",
       "color": "bright",
@@ -415,24 +378,6 @@
       "borderWidth": "4px"
     },
     {
-      "id": "tQlsRCRQdDqDDestZFR1",
-      "type": "title",
-      "text": "大基數減重",
-      "align": "center",
-      "size": "xl",
-      "bold": true
-    },
-    {
-      "id": "udYAhlPwA4qoRqLNNuWA",
-      "type": "square",
-      "items": [
-        {
-          "image": "/images/blocks_udYAhlPwA4qoRqLNNuWA_itemMap.HCmmiHdTcKHHk7NUk5CiD.image.webp",
-          "alt": "大基數學員前後對比照和回饋訊息截圖"
-        }
-      ]
-    },
-    {
       "id": "VLeoSL0hBWIfNyJclXgj",
       "type": "title",
       "text": "小基數減脂",
@@ -521,7 +466,7 @@
       "items": [
         {
           "text": "減肥一定得餓肚子嗎？",
-          "description": "減肥餓肚子，先失敗一半，多數人餓肚子就是為了讓肥可以減快一點，但殊不知餓肚子對自己與身體的壓力，影響荷爾蒙分泌，長期而言反而會讓減脂不順利，更不用說，靠餓肚子減肥，堅持不下去只是時間問題，當不繼續餓就是復胖的開始"
+          "description": "減肥餓肚子，先失敗一半，多數人餓肚子就是為了讓肥可以減快一點，但殊不知餓肚子對自己與身體的壓力，影響荷爾蒙分泌，長期而言反而會讓減脂不順利，更不用說，靠餓肚子減肥，堅持不下去只是時間問題，當不繼續餓就是復胖的開始。"
         },
         {
           "text": "每天外食也可以減嗎？",
@@ -536,7 +481,7 @@
           "description": "很多人減肥一開始不需要靠運動，上方的成功案例，多數都沒有運動習慣。運動是減肥的加分項，而不是必須，當平常沒有運動習慣，而為了減肥突然大量運動，很容易把自己搞得很累壓力又大反而影響減肥，可以從走路開始就好。"
         },
         {
-          "text": "減肥必須餐餐原型食物才能瘦嗎？",
+          "text": "減肥必須餐餐\n原型食物才能瘦嗎？",
           "description": "原型食物因為營養密度高，確實很適合在減脂時食用，但這並不代表我們餐餐都需要吃原型食物。減肥，不是把飲食吃到100分才能瘦，我帶了上百位學員成功減肥，他們來找我前大多都是餐餐原型食物，你可能會想，蛤我以為會是吃得很多很放縱誒，不不不，如果是那樣，他們自己管住嘴就好，沒必要花錢找人管著自己的嘴，所以通常來找我的都是很自律肥仍減不下來的。那為什麼會這樣？因為大多數人減肥只知道少吃多動，卻忽略了壓力，壓力一大，影響荷爾蒙分泌，脂肪代謝不會順利。這就是為何我一直強調要把減肥融入生活，除了可以維持更久實現不復胖，也為了讓學員在減肥過程中可以更加順利有效率。"
         }
       ]
@@ -626,8 +571,7 @@
       "withDescription": false,
       "items": [
         {
-          "text": "Gary營養師 生活減肥諮詢",
-          "icon": "website",
+          "text": "預約免費諮詢",
           "animation": "pulse",
           "url": "https://tracking.dietitianbgg.fit/consult/g"
         }
@@ -636,7 +580,7 @@
     {
       "id": "4VuIUStzcqCNlDqrJzeC",
       "type": "title",
-      "text": "諮詢名額有限，每週 8 位，額滿順延。",
+      "text": "諮詢免費，每週 8 位，額滿就排下一週。",
       "align": "center",
       "size": "sm",
       "bold": true
