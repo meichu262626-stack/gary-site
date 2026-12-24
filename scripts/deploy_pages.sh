@@ -8,6 +8,13 @@ export PATH="$HOME/.local/node/bin:$PATH"
 # 草稿分支不能上線
 if [ "$(git branch --show-current)" != "main" ]; then echo "不在 main 分支，停止上線"; exit 1; fi
 
+# 學員圖不放倉庫，上線前才從倉庫外的資料夾放進來
+STUDENT="../學員圖_上線才放進去"
+[ -d "$STUDENT" ] && cp "$STUDENT"/* public/images/
+if git ls-files -ci --exclude-standard | grep -q "public/images"; then echo "有學員圖被加進倉庫，停止上線"; exit 1; fi
+# 網站用到的圖少一張就不上線
+for f in $(grep -oE '/images/[^"]+' data/site.json | sort -u); do [ -f "public$f" ] || { echo "少了圖：$f，停止上線"; exit 1; }; done
+
 rm -rf out
 GITHUB_PAGES=1 NEXT_PUBLIC_GA_ID=${NEXT_PUBLIC_GA_ID:-G-7C4LRZXC1Z} SITE_URL=https://meichu262626-stack.github.io NEXT_TELEMETRY_DISABLED=1 npx next build
 # 網站上沒用到的圖不要傳上去（例如收起來的學員照），本機檔案不動

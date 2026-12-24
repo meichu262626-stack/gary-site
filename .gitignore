@@ -4,3 +4,16 @@ node_modules
 !.env.example
 .DS_Store
 out
+
+# 學員照片和對話不進倉庫：原檔在「個人網站/學員圖_上線才放進去」，上線腳本會自動放進來
+public/images/student_*
+public/images/blocks_qvDx*
+public/images/blocks_VSdH*
+public/images/blocks_Y4Oj*
+public/images/blocks_y7eP*
+public/images/blocks_IvHI*
+public/images/blocks_LjuB*
+public/images/blocks_UQyn*
+public/images/blocks_mpew*
+public/images/blocks_sDAz*
+public/images/blocks_udYA*
