@@ -1,0 +1,6 @@
+:HL["/gary-site/_next/static/chunks/2ktucu-k4_ef0.css","style"]
+:HL["/gary-site/_next/static/media/7226b177135961b4-s.p.3mjzw95c0-_52.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"starbucks-low-calorie-drinks","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"articles","h":262240,"c":"$Q2"}]]
+0:{"b":"sYeb7izG_LIB4TYABN_Yh","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

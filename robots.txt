@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+Disallow: /admin/
+
+Sitemap: https://meichu262626-stack.github.io/gary-site/sitemap.xml
