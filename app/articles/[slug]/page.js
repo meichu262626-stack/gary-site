@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import ArticleTitle from "../../../components/ArticleTitle";
+import Care from "../../../components/Care";
 import Markdown from "../../../components/Markdown";
 import { getArticle, getArticles, getNext, shareImage } from "../../../lib/articles";
 import { getSite, pageUrl } from "../../../lib/content";
@@ -67,7 +68,7 @@ export default async function Article({ params }) {
       <h1><ArticleTitle text={a.title} /></h1>
       <p className="art-meta">Gary營養師・{(a.updated || a.date).replaceAll("-", "/")}{a.updated ? " 更新" : ""}</p>
       <Markdown text={a.body} />
-      <p className="art-care">健康的人一天蛋 1～2 顆就好。膽固醇高、有慢性病、懷孕或哺乳的人，先問醫師或營養師。</p>
+      <Care a={a} />
       <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
         {lineButton(a)}
       </a>
