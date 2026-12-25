@@ -1138,6 +1138,11 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 .nowrap { white-space: nowrap; }
 .art-table th { background: #17191b; color: var(--theme); white-space: nowrap; }
 .art-table tr:last-child td { border-bottom: 0; }
+.art-table.tight td { word-break: keep-all; }
+.art-table.tight th:not(:first-child), .art-table.tight td:not(:first-child) { padding-left: 5px; }
+.art-table.tight th:not(:last-child), .art-table.tight td:not(:last-child) { padding-right: 5px; }
+@media (max-width: 374px) { .art-table.tight table { font-size: 13px; } }
+@media (max-width: 345px) { .art-table.tight td { word-break: normal; } .art-table.tight .chunk { display: inline; } }
 .art-care { text-wrap: pretty; margin: 24px 0 0; padding: 12px 14px; border: 1px solid #444; border-radius: 10px; font-size: 15px; line-height: 1.7; color: #d6d6d6; }
 .art-care .art-body ul { margin: 0; padding-left: 1.2em; }
 .art-care .art-body li { margin: 0; font-size: 15px; line-height: 1.7; }

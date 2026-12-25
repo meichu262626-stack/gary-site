@@ -24,7 +24,7 @@ function inline(text) {
 // 數字欄縮窄靠右，把寬度留給食物名稱；「熱量（大卡）」的單位排到第二行
 const isNum = (c) => /^([\d.,～]+|—|看包裝)$/.test(c);
 
-// 換行只在指定的符號前後斷，不把詞切成兩半
+// 換行只在指定的符號前後斷，不把詞切成兩半（5 欄的窄表：空格和頓號後面斷）
 const chunks = (text, at) => {
   const parts = text.split(at);
   return parts.length < 2 ? inline(text) : parts.map((t, i) => <span key={i} className="chunk">{inline(t)}</span>);
@@ -65,14 +65,14 @@ export default function Markdown({ text }) {
       const short = head.map((_, j) => !num[j] && body.every((r) => r[j].length <= 5));
       const cls = (j) => (num[j] ? "num" : short[j] ? "short" : undefined);
       out.push(
-        <div className="art-table" key={key}>
+        <div className={head.length > 4 ? "art-table tight" : "art-table"} key={key}>
           <table>
             <thead>
               <tr>{head.map((c, j) => <th key={j} className={cls(j)}><Head text={c} /></th>)}</tr>
             </thead>
             <tbody>
               {body.map((r, k) => (
-                <tr key={k}>{r.map((c, j) => <td key={j} className={cls(j)}>{chunks(c, /(?=＋|（)|(?<=，)/)}</td>)}</tr>
+                <tr key={k}>{r.map((c, j) => <td key={j} className={cls(j)}>{chunks(c, head.length > 4 ? /(?<=[ 、])/ : /(?=＋|（)|(?<=，)/)}</td>)}</tr>
               ))}
             </tbody>
           </table>
