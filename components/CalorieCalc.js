@@ -123,7 +123,7 @@ export default function CalorieCalc({ line }) {
           <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
             知道要吃多少了，加 LINE 領減脂菜單
           </a>
-          <p className="calc-line">加入後傳「菜單」，領 22 頁減脂菜單。菜單一天大約 1,400 多大卡，跟你的數字不同，就用飯加減，半碗大約 150 大卡。</p>
+          <p className="calc-line">加入後傳「菜單」，領 22 頁減脂菜單：點連結填信箱，檔案寄給你。菜單一天大約 1,400 多大卡，跟你的數字不同，就用飯加減，半碗大約 150 大卡。</p>
         </>
       )}
     </div>
