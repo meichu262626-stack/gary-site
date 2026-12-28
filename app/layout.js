@@ -5,6 +5,8 @@ import { Noto_Sans } from "next/font/google";
 const notoSans = Noto_Sans({ subsets: ["latin"], weight: ["400", "500", "600", "700", "800", "900"], variable: "--font-latin", display: "swap" });
 import { getSite, SITE_ORIGIN, pageUrl, consultLink } from "../lib/content";
 import BottomBar from "../components/BottomBar";
+import { getArticles } from "../lib/articles";
+import { getGift } from "../lib/gift";
 import Analytics from "../components/Analytics";
 import ImagePreloader from "../components/ImagePreloader";
 
@@ -41,6 +43,8 @@ export default async function RootLayout({ children }) {
   const { profile, social } = site;
   const lineUrl = social.find((s) => s.platform === "line")?.url;
   const consultUrl = consultLink(site);
+  // 每篇文章送什麼，下方固定列要跟文章裡的按鈕一樣
+  const gifts = Object.fromEntries(getArticles().map((a) => { const g = getGift(a); return [a.slug, { key: g.key, name: g.name, short: g.short }]; }));
   // 給搜尋引擎看的「這個人是誰」
   const personLd = {
     "@context": "https://schema.org",
@@ -61,7 +65,7 @@ export default async function RootLayout({ children }) {
             <span>© {new Date().getFullYear()} {profile.name}</span>
           </footer>
         </div>
-        <BottomBar lineUrl={lineUrl} consultUrl={consultUrl} />
+        <BottomBar lineUrl={lineUrl} consultUrl={consultUrl} gifts={gifts} />
         <Analytics />
         <ImagePreloader />
       </body>

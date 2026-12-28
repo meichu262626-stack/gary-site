@@ -5,16 +5,9 @@ import Care from "../../../components/Care";
 import Markdown from "../../../components/Markdown";
 import { getArticle, getArticles, getNext, shareImage } from "../../../lib/articles";
 import { getSite, pageUrl } from "../../../lib/content";
+import { getGift } from "../../../lib/gift";
 
 export const dynamicParams = false;
-
-// 按鈕跟內文最後叫人傳的關鍵字是同一份東西
-const GIFTS = { 外食: "外食菜單", 菜單: "減脂菜單", 早餐: "早餐懶人包" };
-function lineButton(a) {
-  const key = a.body.match(/傳「(.+?)」/)?.[1];
-  if (!GIFTS[key]) throw new Error(`文章結尾的關鍵字不對：${a.title}`);
-  return `加官方 LINE 領${GIFTS[key]}`;
-}
 
 export function generateStaticParams() {
   return getArticles().map((a) => ({ slug: a.slug }));
@@ -39,6 +32,7 @@ export default async function Article({ params }) {
   const { social } = await getSite();
   const line = social.find((s) => s.platform === "line")?.url;
   const others = getNext(a);
+  const gift = getGift(a);
   const url = pageUrl(`/articles/${a.slug}/`);
   // 給搜尋引擎看的：這是一篇文章、誰寫的、哪天寫的，還有它在網站的哪一層
   const ld = {
@@ -67,11 +61,15 @@ export default async function Article({ params }) {
       <Link href="/articles/" className="art-back">‹ 看全部文章</Link>
       <h1><ArticleTitle text={a.title} /></h1>
       <p className="art-meta">Gary營養師・{(a.updated || a.date).replaceAll("-", "/")}{a.updated ? " 更新" : ""}</p>
-      <Markdown text={a.body} />
+      <Markdown text={gift.body} />
       <Care a={a} />
-      <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
-        {lineButton(a)}
-      </a>
+      <div className="art-end">
+        <Markdown text={gift.end} />
+        <a href={line} className="art-line" target="_blank" rel="noopener noreferrer">
+          加官方 LINE 領{gift.name}
+        </a>
+        <p className="art-how">傳「{gift.key}」，{gift.how}</p>
+      </div>
       {others.length > 0 && (
         <>
           <h2 className="art-more">接著看</h2>

@@ -1147,7 +1147,11 @@ a.list-btn:hover, a.list-btn:focus { color: #0b0b0b; }
 .art-care .art-body ul { margin: 0; padding-left: 1.2em; }
 .art-care .art-body li { margin: 0; font-size: 15px; line-height: 1.7; }
 .art-care .art-body li + li { margin-top: 6px; }
-.art-line { display: block; margin: 28px 0 8px; padding: 14px; border-radius: 14px; background: #06863a; color: #fff; font-weight: 700; text-align: center; }
+.art-end { margin: 24px 0 8px; }
+.art-how, .fs-how { margin-top: 8px; font-size: 14px; line-height: 1.6; color: #d6d6d6; text-align: center; }
+.bb-gift { background: #06863a; color: #fff; line-height: 20px; padding: 7px 8px; }
+.bb-gift small { display: block; font-size: 12px; line-height: 16px; font-weight: 400; }
+.art-line { display: block; margin: 14px 0 0; padding: 14px; border-radius: 14px; background: #06863a; color: #fff; font-weight: 700; text-align: center; }
 .art-card { display: block; padding: 14px 16px; margin-top: 12px; border: 1px solid #333; border-radius: 12px; background: #121314; }
 .art-card strong { display: block; color: #fff; line-height: 1.5; }
 .art-card > span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; margin-top: 4px; font-size: 14px; line-height: 1.6; color: #b5b5b5; }

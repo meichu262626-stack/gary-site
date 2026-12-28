@@ -20,6 +20,7 @@ export function FirstScreen({ site }) {
       <a href={hero.cta.url} className="fs-main" target="_blank" rel="noopener noreferrer">
         {hero.cta.text}
       </a>
+      {hero.cta.note && <p className="fs-how">{hero.cta.note}</p>}
       {consultUrl && (
         <a href={consultUrl} className="fs-second" target="_blank" rel="noopener noreferrer">
           想直接聊？預約免費諮詢
