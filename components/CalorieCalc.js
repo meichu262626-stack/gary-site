@@ -69,7 +69,7 @@ export default function CalorieCalc({ line }) {
             </label>
           ))}
         </fieldset>
-        <p className="calc-care">懷孕、哺乳、有慢性病或正在用藥的人，不要照這個數字減，先問醫師或營養師。</p>
+        <p className="calc-care">懷孕、哺乳、有慢性病、正在用藥、未滿 18 歲、常常吃到停不下來的人，不要照這個數字減，先問醫師或營養師。</p>
         <button type="submit" className="calc-go">算一算</button>
         <p className="calc-err" role="alert">{err}</p>
       </form>

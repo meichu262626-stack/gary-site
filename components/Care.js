@@ -10,7 +10,7 @@ const WEEK = "one-week-fat-loss-menu";
 export default function Care({ a }) {
   const t = a.body;
   const lines = [
-    "會過敏的人，先看包裝成分，現做的先問店員。懷孕、哺乳、膽固醇高、有慢性病、正在吃藥的人，先問醫師或營養師再照著吃。",
+    "會過敏的人，先看包裝成分，現做的先問店員。懷孕、哺乳、膽固醇高、有慢性病、正在吃藥、未滿 18 歲、常常吃到停不下來的人，先問醫師或營養師再照著吃。",
     a.slug !== WEEK && `一天三餐怎麼湊，看[一週減肥菜單](/articles/${WEEK}/)。`,
     [
       EGG.test(t) && "健康的人，一天 1～2 顆蛋。",
