@@ -15,7 +15,7 @@ export default function Care({ a }) {
     [
       EGG.test(t) && "健康的人，一天 1～2 顆蛋。",
       RAW.test(t) && "溏心蛋、溫泉蛋、半熟蛋沒有全熟，懷孕的人、小小孩和長輩不要吃。",
-      CAF.test(t) && "咖啡因大人一天 [300 毫克](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51249&sid=13694)以內，12～18 歲 100 毫克以內，小孩不要喝，懷孕的人 [200 毫克](https://www.hpa.gov.tw/Pages/Detail.aspx?nodeid=4306&pid=13853)以內，茶也要算。",
+      CAF.test(t) && "咖啡因大人一天 [300 毫克](https://www.fda.gov.tw/TC/siteListContent.aspx?id=51249&sid=13694)以內，12～18 歲 100 毫克以內，小孩不要喝，懷孕的人 [200 毫克](https://mammy.hpa.gov.tw/News/484)以內，茶也要算。",
     ].filter(Boolean).join(""),
   ].filter(Boolean);
   return (
